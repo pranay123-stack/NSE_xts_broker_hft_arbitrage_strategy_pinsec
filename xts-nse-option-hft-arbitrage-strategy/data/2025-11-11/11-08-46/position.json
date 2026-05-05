@@ -1,0 +1,3584 @@
+[
+  {
+    "signal_id": "ENTRY_ARB2_25600_20251111_110921_299516",
+    "strategy": "ARB2",
+    "strike": 25600,
+    "entry_spread": 1.3499999999999943,
+    "entry_prices": {
+      "call": 232.0,
+      "put": 230.65,
+      "futures": 25594.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25600_20251111_110921_299516_LEG0",
+      "ENTRY_ARB2_25600_20251111_110921_299516_LEG1",
+      "ENTRY_ARB2_25600_20251111_110921_299516_LEG2"
+    ],
+    "saved_at": "2025-11-11T11:09:21.614701"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25600_20251111_111205_030003",
+    "strategy": "ARB2",
+    "strike": 25600,
+    "entry_spread": -7.300000000000011,
+    "entry_prices": {
+      "call": 228.35,
+      "put": 235.65,
+      "futures": 25588.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25600_20251111_111205_030003_LEG0",
+      "ENTRY_ARB2_25600_20251111_111205_030003_LEG1",
+      "ENTRY_ARB2_25600_20251111_111205_030003_LEG2"
+    ],
+    "saved_at": "2025-11-11T11:12:05.073860"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25600_20251111_111342_611285",
+    "strategy": "ARB2",
+    "strike": 25600,
+    "entry_spread": -7.599999999999994,
+    "entry_prices": {
+      "call": 228.3,
+      "put": 235.9,
+      "futures": 25587.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25600_20251111_111342_611285_LEG0",
+      "ENTRY_ARB2_25600_20251111_111342_611285_LEG1",
+      "ENTRY_ARB2_25600_20251111_111342_611285_LEG2"
+    ],
+    "saved_at": "2025-11-11T11:13:43.174174"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25600_20251111_111850_090516",
+    "strategy": "ARB2",
+    "strike": 25600,
+    "entry_spread": -15.25,
+    "entry_prices": {
+      "call": 224.65,
+      "put": 239.9,
+      "futures": 25580.9
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25600_20251111_111850_090516_LEG0",
+      "ENTRY_ARB2_25600_20251111_111850_090516_LEG1",
+      "ENTRY_ARB2_25600_20251111_111850_090516_LEG2"
+    ],
+    "saved_at": "2025-11-11T11:18:50.136151"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25600_20251111_112903_873700",
+    "strategy": "ARB2",
+    "strike": 25600,
+    "entry_spread": -12.0,
+    "entry_prices": {
+      "call": 225.9,
+      "put": 237.9,
+      "futures": 25584.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25600_20251111_112903_873700_LEG0",
+      "ENTRY_ARB2_25600_20251111_112903_873700_LEG1",
+      "ENTRY_ARB2_25600_20251111_112903_873700_LEG2"
+    ],
+    "saved_at": "2025-11-11T11:29:03.919776"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25600_20251111_113233_442995",
+    "strategy": "ARB2",
+    "strike": 25600,
+    "entry_spread": -10.949999999999989,
+    "entry_prices": {
+      "call": 226.65,
+      "put": 237.6,
+      "futures": 25585.4
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25600_20251111_113233_442995_LEG0",
+      "ENTRY_ARB2_25600_20251111_113233_442995_LEG1",
+      "ENTRY_ARB2_25600_20251111_113233_442995_LEG2"
+    ],
+    "saved_at": "2025-11-11T11:32:33.491541"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25600_20251111_113639_531567",
+    "strategy": "ARB2",
+    "strike": 25600,
+    "entry_spread": -18.0,
+    "entry_prices": {
+      "call": 222.7,
+      "put": 240.7,
+      "futures": 25578.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25600_20251111_113639_531567_LEG0",
+      "ENTRY_ARB2_25600_20251111_113639_531567_LEG1",
+      "ENTRY_ARB2_25600_20251111_113639_531567_LEG2"
+    ],
+    "saved_at": "2025-11-11T11:36:40.089770"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25600_20251111_113826_106401",
+    "strategy": "ARB2",
+    "strike": 25600,
+    "entry_spread": -7.5,
+    "entry_prices": {
+      "call": 228.25,
+      "put": 235.75,
+      "futures": 25587.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25600_20251111_113826_106401_LEG0",
+      "ENTRY_ARB2_25600_20251111_113826_106401_LEG1",
+      "ENTRY_ARB2_25600_20251111_113826_106401_LEG2"
+    ],
+    "saved_at": "2025-11-11T11:38:26.153868"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25600_20251111_113938_955175",
+    "strategy": "ARB2",
+    "strike": 25600,
+    "entry_spread": -0.5500000000000114,
+    "entry_prices": {
+      "call": 232.45,
+      "put": 233.0,
+      "futures": 25595.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25600_20251111_113938_955175_LEG0",
+      "ENTRY_ARB2_25600_20251111_113938_955175_LEG1",
+      "ENTRY_ARB2_25600_20251111_113938_955175_LEG2"
+    ],
+    "saved_at": "2025-11-11T11:39:39.003219"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122857_625772",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -13.099999999999994,
+    "entry_prices": {
+      "call": 218.0,
+      "put": 231.1,
+      "futures": 243.05
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122857_625772_LEG0",
+      "ENTRY_ARB1_250_20251111_122857_625772_LEG1",
+      "ENTRY_ARB1_250_20251111_122857_625772_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:28:57.678876"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122858_737626",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -15.099999999999994,
+    "entry_prices": {
+      "call": 217.0,
+      "put": 232.1,
+      "futures": 25679.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122858_737626_LEG0",
+      "ENTRY_ARB2_25700_20251111_122858_737626_LEG1",
+      "ENTRY_ARB2_25700_20251111_122858_737626_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:28:58.787424"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122859_747944",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -13.099999999999994,
+    "entry_prices": {
+      "call": 218.0,
+      "put": 231.1,
+      "futures": 207.9
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122859_747944_LEG0",
+      "ENTRY_ARB1_200_20251111_122859_747944_LEG1",
+      "ENTRY_ARB1_200_20251111_122859_747944_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:28:59.796850"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122900_555220",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -13.099999999999994,
+    "entry_prices": {
+      "call": 218.0,
+      "put": 231.1,
+      "futures": 244.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122900_555220_LEG0",
+      "ENTRY_ARB1_250_20251111_122900_555220_LEG1",
+      "ENTRY_ARB1_250_20251111_122900_555220_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:00.766778"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122902_673651",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -13.099999999999994,
+    "entry_prices": {
+      "call": 218.0,
+      "put": 231.1,
+      "futures": 244.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122902_673651_LEG0",
+      "ENTRY_ARB1_250_20251111_122902_673651_LEG1",
+      "ENTRY_ARB1_250_20251111_122902_673651_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:02.723212"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122904_392812",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -11.349999999999994,
+    "entry_prices": {
+      "call": 219.75,
+      "put": 231.1,
+      "futures": 245.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122904_392812_LEG0",
+      "ENTRY_ARB1_250_20251111_122904_392812_LEG1",
+      "ENTRY_ARB1_250_20251111_122904_392812_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:04.441588"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122905_911807",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -11.349999999999994,
+    "entry_prices": {
+      "call": 219.75,
+      "put": 231.1,
+      "futures": 205.8
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122905_911807_LEG0",
+      "ENTRY_ARB1_200_20251111_122905_911807_LEG1",
+      "ENTRY_ARB1_200_20251111_122905_911807_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:05.966173"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122906_821538",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -11.349999999999994,
+    "entry_prices": {
+      "call": 219.75,
+      "put": 231.1,
+      "futures": 205.8
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122906_821538_LEG0",
+      "ENTRY_ARB1_200_20251111_122906_821538_LEG1",
+      "ENTRY_ARB1_200_20251111_122906_821538_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:07.382231"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122907_730154",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -11.349999999999994,
+    "entry_prices": {
+      "call": 219.75,
+      "put": 231.1,
+      "futures": 245.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122907_730154_LEG0",
+      "ENTRY_ARB1_250_20251111_122907_730154_LEG1",
+      "ENTRY_ARB1_250_20251111_122907_730154_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:07.857027"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122909_242862",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -11.349999999999994,
+    "entry_prices": {
+      "call": 219.75,
+      "put": 231.1,
+      "futures": 245.35
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122909_242862_LEG0",
+      "ENTRY_ARB1_250_20251111_122909_242862_LEG1",
+      "ENTRY_ARB1_250_20251111_122909_242862_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:09.296853"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122910_356962",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -10.099999999999994,
+    "entry_prices": {
+      "call": 218.8,
+      "put": 228.9,
+      "futures": 25683.2
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122910_356962_LEG0",
+      "ENTRY_ARB2_25700_20251111_122910_356962_LEG1",
+      "ENTRY_ARB2_25700_20251111_122910_356962_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:10.410708"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122911_367520",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.099999999999994,
+    "entry_prices": {
+      "call": 219.8,
+      "put": 227.9,
+      "futures": 203.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122911_367520_LEG0",
+      "ENTRY_ARB1_200_20251111_122911_367520_LEG1",
+      "ENTRY_ARB1_200_20251111_122911_367520_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:11.417762"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122912_377668",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -10.099999999999994,
+    "entry_prices": {
+      "call": 218.8,
+      "put": 228.9,
+      "futures": 25685.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122912_377668_LEG0",
+      "ENTRY_ARB2_25700_20251111_122912_377668_LEG1",
+      "ENTRY_ARB2_25700_20251111_122912_377668_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:12.428141"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122913_387775",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -10.099999999999994,
+    "entry_prices": {
+      "call": 218.8,
+      "put": 228.9,
+      "futures": 25685.2
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122913_387775_LEG0",
+      "ENTRY_ARB2_25700_20251111_122913_387775_LEG1",
+      "ENTRY_ARB2_25700_20251111_122913_387775_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:13.954798"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122914_197986",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -10.099999999999994,
+    "entry_prices": {
+      "call": 218.8,
+      "put": 228.9,
+      "futures": 25682.8
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122914_197986_LEG0",
+      "ENTRY_ARB2_25700_20251111_122914_197986_LEG1",
+      "ENTRY_ARB2_25700_20251111_122914_197986_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:14.427136"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122915_204415",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.799999999999983,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.7,
+      "futures": 243.65
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122915_204415_LEG0",
+      "ENTRY_ARB1_250_20251111_122915_204415_LEG1",
+      "ENTRY_ARB1_250_20251111_122915_204415_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:15.807660"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122916_114879",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.799999999999983,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.7,
+      "futures": 244.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122916_114879_LEG0",
+      "ENTRY_ARB1_250_20251111_122916_114879_LEG1",
+      "ENTRY_ARB1_250_20251111_122916_114879_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:16.244524"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122917_127529",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.799999999999983,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.7,
+      "futures": 204.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122917_127529_LEG0",
+      "ENTRY_ARB1_200_20251111_122917_127529_LEG1",
+      "ENTRY_ARB1_200_20251111_122917_127529_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:17.184673"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122917_636230",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -12.799999999999983,
+    "entry_prices": {
+      "call": 216.9,
+      "put": 229.7,
+      "futures": 25683.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122917_636230_LEG0",
+      "ENTRY_ARB2_25700_20251111_122917_636230_LEG1",
+      "ENTRY_ARB2_25700_20251111_122917_636230_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:18.151396"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122919_548852",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.799999999999983,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.7,
+      "futures": 244.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122919_548852_LEG0",
+      "ENTRY_ARB1_250_20251111_122919_548852_LEG1",
+      "ENTRY_ARB1_250_20251111_122919_548852_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:19.606517"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122920_561260",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -12.799999999999983,
+    "entry_prices": {
+      "call": 216.9,
+      "put": 229.7,
+      "futures": 25683.2
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122920_561260_LEG0",
+      "ENTRY_ARB2_25700_20251111_122920_561260_LEG1",
+      "ENTRY_ARB2_25700_20251111_122920_561260_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:21.140994"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122921_572609",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.799999999999983,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.7,
+      "futures": 204.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122921_572609_LEG0",
+      "ENTRY_ARB1_200_20251111_122921_572609_LEG1",
+      "ENTRY_ARB1_200_20251111_122921_572609_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:22.141424"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122923_384895",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.799999999999983,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.7,
+      "futures": 204.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122923_384895_LEG0",
+      "ENTRY_ARB1_200_20251111_122923_384895_LEG1",
+      "ENTRY_ARB1_200_20251111_122923_384895_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:23.439124"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122924_499570",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.799999999999983,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.7,
+      "futures": 244.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122924_499570_LEG0",
+      "ENTRY_ARB1_250_20251111_122924_499570_LEG1",
+      "ENTRY_ARB1_250_20251111_122924_499570_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:24.556947"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122925_410747",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -12.799999999999983,
+    "entry_prices": {
+      "call": 216.9,
+      "put": 229.7,
+      "futures": 25682.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122925_410747_LEG0",
+      "ENTRY_ARB2_25700_20251111_122925_410747_LEG1",
+      "ENTRY_ARB2_25700_20251111_122925_410747_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:25.523579"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122926_420649",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.1,
+      "futures": 204.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122926_420649_LEG0",
+      "ENTRY_ARB1_200_20251111_122926_420649_LEG1",
+      "ENTRY_ARB1_200_20251111_122926_420649_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:26.990929"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122927_428990",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -12.199999999999989,
+    "entry_prices": {
+      "call": 216.9,
+      "put": 229.1,
+      "futures": 25682.8
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122927_428990_LEG0",
+      "ENTRY_ARB2_25700_20251111_122927_428990_LEG1",
+      "ENTRY_ARB2_25700_20251111_122927_428990_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:27.488936"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122928_437443",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -12.199999999999989,
+    "entry_prices": {
+      "call": 216.9,
+      "put": 229.1,
+      "futures": 25683.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122928_437443_LEG0",
+      "ENTRY_ARB2_25700_20251111_122928_437443_LEG1",
+      "ENTRY_ARB2_25700_20251111_122928_437443_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:28.498132"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122929_947417",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.1,
+      "futures": 204.45
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122929_947417_LEG0",
+      "ENTRY_ARB1_200_20251111_122929_947417_LEG1",
+      "ENTRY_ARB1_200_20251111_122929_947417_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:30.008211"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122930_956548",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.1,
+      "futures": 244.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122930_956548_LEG0",
+      "ENTRY_ARB1_250_20251111_122930_956548_LEG1",
+      "ENTRY_ARB1_250_20251111_122930_956548_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:31.013301"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122931_564525",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.1,
+      "futures": 204.45
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122931_564525_LEG0",
+      "ENTRY_ARB1_200_20251111_122931_564525_LEG1",
+      "ENTRY_ARB1_200_20251111_122931_564525_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:31.980027"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122932_373952",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -12.199999999999989,
+    "entry_prices": {
+      "call": 216.9,
+      "put": 229.1,
+      "futures": 25682.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122932_373952_LEG0",
+      "ENTRY_ARB2_25700_20251111_122932_373952_LEG1",
+      "ENTRY_ARB2_25700_20251111_122932_373952_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:32.587527"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122934_084557",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.1,
+      "futures": 244.9
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122934_084557_LEG0",
+      "ENTRY_ARB1_250_20251111_122934_084557_LEG1",
+      "ENTRY_ARB1_250_20251111_122934_084557_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:34.142412"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122935_901979",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.1,
+      "futures": 244.85
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122935_901979_LEG0",
+      "ENTRY_ARB1_250_20251111_122935_901979_LEG1",
+      "ENTRY_ARB1_250_20251111_122935_901979_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:35.960077"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122936_710060",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.1,
+      "futures": 204.45
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122936_710060_LEG0",
+      "ENTRY_ARB1_200_20251111_122936_710060_LEG1",
+      "ENTRY_ARB1_200_20251111_122936_710060_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:36.925224"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122937_719435",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.1,
+      "futures": 244.85
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122937_719435_LEG0",
+      "ENTRY_ARB1_250_20251111_122937_719435_LEG1",
+      "ENTRY_ARB1_250_20251111_122937_719435_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:37.782459"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122939_433216",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.1,
+      "futures": 244.35
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122939_433216_LEG0",
+      "ENTRY_ARB1_250_20251111_122939_433216_LEG1",
+      "ENTRY_ARB1_250_20251111_122939_433216_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:39.489378"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122940_945518",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.1,
+      "futures": 244.35
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122940_945518_LEG0",
+      "ENTRY_ARB1_250_20251111_122940_945518_LEG1",
+      "ENTRY_ARB1_250_20251111_122940_945518_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:41.025060"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122942_763051",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.1,
+      "futures": 244.35
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122942_763051_LEG0",
+      "ENTRY_ARB1_250_20251111_122942_763051_LEG1",
+      "ENTRY_ARB1_250_20251111_122942_763051_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:42.822993"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_122944_280081",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.9,
+      "put": 228.1,
+      "futures": 244.35
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_122944_280081_LEG0",
+      "ENTRY_ARB1_250_20251111_122944_280081_LEG1",
+      "ENTRY_ARB1_250_20251111_122944_280081_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:44.343109"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122945_590725",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -10.550000000000011,
+    "entry_prices": {
+      "call": 217.95,
+      "put": 228.5,
+      "futures": 25685.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122945_590725_LEG0",
+      "ENTRY_ARB2_25700_20251111_122945_590725_LEG1",
+      "ENTRY_ARB2_25700_20251111_122945_590725_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:45.648097"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122946_602137",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -10.550000000000011,
+    "entry_prices": {
+      "call": 217.95,
+      "put": 228.5,
+      "futures": 25685.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122946_602137_LEG0",
+      "ENTRY_ARB2_25700_20251111_122946_602137_LEG1",
+      "ENTRY_ARB2_25700_20251111_122946_602137_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:46.666730"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122947_915238",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122947_915238_LEG0",
+      "ENTRY_ARB1_200_20251111_122947_915238_LEG1",
+      "ENTRY_ARB1_200_20251111_122947_915238_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:47.978047"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122948_822472",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -9.75,
+    "entry_prices": {
+      "call": 218.75,
+      "put": 228.5,
+      "futures": 25685.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122948_822472_LEG0",
+      "ENTRY_ARB2_25700_20251111_122948_822472_LEG1",
+      "ENTRY_ARB2_25700_20251111_122948_822472_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:48.940342"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122949_732719",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -7.75,
+    "entry_prices": {
+      "call": 219.75,
+      "put": 227.5,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122949_732719_LEG0",
+      "ENTRY_ARB1_200_20251111_122949_732719_LEG1",
+      "ENTRY_ARB1_200_20251111_122949_732719_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:49.848665"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122951_142491",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -7.75,
+    "entry_prices": {
+      "call": 219.75,
+      "put": 227.5,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122951_142491_LEG0",
+      "ENTRY_ARB1_200_20251111_122951_142491_LEG1",
+      "ENTRY_ARB1_200_20251111_122951_142491_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:51.206548"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122952_449942",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -9.75,
+    "entry_prices": {
+      "call": 218.75,
+      "put": 228.5,
+      "futures": 25685.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122952_449942_LEG0",
+      "ENTRY_ARB2_25700_20251111_122952_449942_LEG1",
+      "ENTRY_ARB2_25700_20251111_122952_449942_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:52.511562"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122954_068087",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -9.75,
+    "entry_prices": {
+      "call": 218.75,
+      "put": 228.5,
+      "futures": 25685.4
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122954_068087_LEG0",
+      "ENTRY_ARB2_25700_20251111_122954_068087_LEG1",
+      "ENTRY_ARB2_25700_20251111_122954_068087_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:54.131945"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122954_574175",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -7.75,
+    "entry_prices": {
+      "call": 219.75,
+      "put": 227.5,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122954_574175_LEG0",
+      "ENTRY_ARB1_200_20251111_122954_574175_LEG1",
+      "ENTRY_ARB1_200_20251111_122954_574175_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:55.093511"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122955_882670",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -9.75,
+    "entry_prices": {
+      "call": 218.75,
+      "put": 228.5,
+      "futures": 25685.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122955_882670_LEG0",
+      "ENTRY_ARB2_25700_20251111_122955_882670_LEG1",
+      "ENTRY_ARB2_25700_20251111_122955_882670_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:55.947060"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122956_390291",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -7.75,
+    "entry_prices": {
+      "call": 219.75,
+      "put": 227.5,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122956_390291_LEG0",
+      "ENTRY_ARB1_200_20251111_122956_390291_LEG1",
+      "ENTRY_ARB1_200_20251111_122956_390291_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:56.906592"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122958_004215",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122958_004215_LEG0",
+      "ENTRY_ARB1_200_20251111_122958_004215_LEG1",
+      "ENTRY_ARB1_200_20251111_122958_004215_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:58.069700"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_122958_813615",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -10.550000000000011,
+    "entry_prices": {
+      "call": 217.95,
+      "put": 228.5,
+      "futures": 25685.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_122958_813615_LEG0",
+      "ENTRY_ARB2_25700_20251111_122958_813615_LEG1",
+      "ENTRY_ARB2_25700_20251111_122958_813615_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:29:59.389696"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_122959_825228",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_122959_825228_LEG0",
+      "ENTRY_ARB1_200_20251111_122959_825228_LEG1",
+      "ENTRY_ARB1_200_20251111_122959_825228_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:00.351940"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123001_339707",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123001_339707_LEG0",
+      "ENTRY_ARB1_200_20251111_123001_339707_LEG1",
+      "ENTRY_ARB1_200_20251111_123001_339707_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:01.404820"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123003_058461",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123003_058461_LEG0",
+      "ENTRY_ARB1_200_20251111_123003_058461_LEG1",
+      "ENTRY_ARB1_200_20251111_123003_058461_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:03.638597"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123004_169312",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -10.550000000000011,
+    "entry_prices": {
+      "call": 217.95,
+      "put": 228.5,
+      "futures": 25685.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123004_169312_LEG0",
+      "ENTRY_ARB2_25700_20251111_123004_169312_LEG1",
+      "ENTRY_ARB2_25700_20251111_123004_169312_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:04.233747"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123004_877962",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.65
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123004_877962_LEG0",
+      "ENTRY_ARB1_200_20251111_123004_877962_LEG1",
+      "ENTRY_ARB1_200_20251111_123004_877962_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:05.195674"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123006_395650",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.65
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123006_395650_LEG0",
+      "ENTRY_ARB1_200_20251111_123006_395650_LEG1",
+      "ENTRY_ARB1_200_20251111_123006_395650_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:06.460534"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123007_406279",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123007_406279_LEG0",
+      "ENTRY_ARB1_200_20251111_123007_406279_LEG1",
+      "ENTRY_ARB1_200_20251111_123007_406279_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:07.472159"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123008_417785",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123008_417785_LEG0",
+      "ENTRY_ARB1_200_20251111_123008_417785_LEG1",
+      "ENTRY_ARB1_200_20251111_123008_417785_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:08.987647"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123009_731513",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123009_731513_LEG0",
+      "ENTRY_ARB1_200_20251111_123009_731513_LEG1",
+      "ENTRY_ARB1_200_20251111_123009_731513_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:09.797222"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123010_541602",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123010_541602_LEG0",
+      "ENTRY_ARB1_200_20251111_123010_541602_LEG1",
+      "ENTRY_ARB1_200_20251111_123010_541602_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:10.757910"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123011_350613",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123011_350613_LEG0",
+      "ENTRY_ARB1_200_20251111_123011_350613_LEG1",
+      "ENTRY_ARB1_200_20251111_123011_350613_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:11.570774"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123013_167271",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123013_167271_LEG0",
+      "ENTRY_ARB1_200_20251111_123013_167271_LEG1",
+      "ENTRY_ARB1_200_20251111_123013_167271_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:13.232814"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123014_276170",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -10.550000000000011,
+    "entry_prices": {
+      "call": 217.95,
+      "put": 228.5,
+      "futures": 25685.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123014_276170_LEG0",
+      "ENTRY_ARB2_25700_20251111_123014_276170_LEG1",
+      "ENTRY_ARB2_25700_20251111_123014_276170_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:14.345309"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123014_885434",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.550000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 227.5,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123014_885434_LEG0",
+      "ENTRY_ARB1_200_20251111_123014_885434_LEG1",
+      "ENTRY_ARB1_200_20251111_123014_885434_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:15.305176"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123016_297385",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -9.950000000000017,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 228.9,
+      "futures": 204.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123016_297385_LEG0",
+      "ENTRY_ARB1_200_20251111_123016_297385_LEG1",
+      "ENTRY_ARB1_200_20251111_123016_297385_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:16.365246"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123017_207760",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -9.950000000000017,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 228.9,
+      "futures": 205.2
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123017_207760_LEG0",
+      "ENTRY_ARB1_200_20251111_123017_207760_LEG1",
+      "ENTRY_ARB1_200_20251111_123017_207760_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:17.325482"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123018_221413",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -9.950000000000017,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 228.9,
+      "futures": 205.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123018_221413_LEG0",
+      "ENTRY_ARB1_200_20251111_123018_221413_LEG1",
+      "ENTRY_ARB1_200_20251111_123018_221413_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:18.296292"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123019_741423",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -9.800000000000011,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 228.75,
+      "futures": 205.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123019_741423_LEG0",
+      "ENTRY_ARB1_200_20251111_123019_741423_LEG1",
+      "ENTRY_ARB1_200_20251111_123019_741423_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:19.810088"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123020_348958",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -13.0,
+    "entry_prices": {
+      "call": 217.95,
+      "put": 230.95,
+      "futures": 25682.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123020_348958_LEG0",
+      "ENTRY_ARB2_25700_20251111_123020_348958_LEG1",
+      "ENTRY_ARB2_25700_20251111_123020_348958_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:20.769262"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123021_358254",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -11.0,
+    "entry_prices": {
+      "call": 218.95,
+      "put": 229.95,
+      "futures": 205.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123021_358254_LEG0",
+      "ENTRY_ARB1_200_20251111_123021_358254_LEG1",
+      "ENTRY_ARB1_200_20251111_123021_358254_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:21.426291"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123022_670535",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -12.300000000000011,
+    "entry_prices": {
+      "call": 216.75,
+      "put": 229.05,
+      "futures": 242.95
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123022_670535_LEG0",
+      "ENTRY_ARB1_250_20251111_123022_670535_LEG1",
+      "ENTRY_ARB1_250_20251111_123022_670535_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:22.738487"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123024_486452",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -12.300000000000011,
+    "entry_prices": {
+      "call": 216.75,
+      "put": 229.05,
+      "futures": 242.95
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123024_486452_LEG0",
+      "ENTRY_ARB1_250_20251111_123024_486452_LEG1",
+      "ENTRY_ARB1_250_20251111_123024_486452_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:24.560048"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123025_801499",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -14.300000000000011,
+    "entry_prices": {
+      "call": 215.75,
+      "put": 230.05,
+      "futures": 25680.8
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123025_801499_LEG0",
+      "ENTRY_ARB2_25700_20251111_123025_801499_LEG1",
+      "ENTRY_ARB2_25700_20251111_123025_801499_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:26.390372"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123026_609484",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -12.5,
+    "entry_prices": {
+      "call": 216.55,
+      "put": 229.05,
+      "futures": 205.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123026_609484_LEG0",
+      "ENTRY_ARB1_200_20251111_123026_609484_LEG1",
+      "ENTRY_ARB1_200_20251111_123026_609484_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:26.857086"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123028_020639",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -12.5,
+    "entry_prices": {
+      "call": 216.55,
+      "put": 229.05,
+      "futures": 241.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123028_020639_LEG0",
+      "ENTRY_ARB1_250_20251111_123028_020639_LEG1",
+      "ENTRY_ARB1_250_20251111_123028_020639_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:28.088161"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123028_629936",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -14.5,
+    "entry_prices": {
+      "call": 215.55,
+      "put": 230.05,
+      "futures": 25681.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123028_629936_LEG0",
+      "ENTRY_ARB2_25700_20251111_123028_629936_LEG1",
+      "ENTRY_ARB2_25700_20251111_123028_629936_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:29.047673"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123029_637739",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -12.5,
+    "entry_prices": {
+      "call": 216.55,
+      "put": 229.05,
+      "futures": 241.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123029_637739_LEG0",
+      "ENTRY_ARB1_250_20251111_123029_637739_LEG1",
+      "ENTRY_ARB1_250_20251111_123029_637739_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:30.488711"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123030_745457",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -14.5,
+    "entry_prices": {
+      "call": 215.55,
+      "put": 230.05,
+      "futures": 25680.8
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123030_745457_LEG0",
+      "ENTRY_ARB2_25700_20251111_123030_745457_LEG1",
+      "ENTRY_ARB2_25700_20251111_123030_745457_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:30.817802"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123031_753286",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -12.5,
+    "entry_prices": {
+      "call": 216.55,
+      "put": 229.05,
+      "futures": 205.35
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123031_753286_LEG0",
+      "ENTRY_ARB1_200_20251111_123031_753286_LEG1",
+      "ENTRY_ARB1_200_20251111_123031_753286_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:31.825213"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123032_359788",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -12.5,
+    "entry_prices": {
+      "call": 216.55,
+      "put": 229.05,
+      "futures": 242.35
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123032_359788_LEG0",
+      "ENTRY_ARB1_250_20251111_123032_359788_LEG1",
+      "ENTRY_ARB1_250_20251111_123032_359788_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:32.780451"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123033_772467",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -12.5,
+    "entry_prices": {
+      "call": 216.55,
+      "put": 229.05,
+      "futures": 244.2
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123033_772467_LEG0",
+      "ENTRY_ARB1_250_20251111_123033_772467_LEG1",
+      "ENTRY_ARB1_250_20251111_123033_772467_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:34.357375"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123036_190071",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -12.5,
+    "entry_prices": {
+      "call": 216.55,
+      "put": 229.05,
+      "futures": 244.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123036_190071_LEG0",
+      "ENTRY_ARB1_250_20251111_123036_190071_LEG1",
+      "ENTRY_ARB1_250_20251111_123036_190071_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:36.264464"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123036_900177",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -12.5,
+    "entry_prices": {
+      "call": 216.55,
+      "put": 229.05,
+      "futures": 243.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123036_900177_LEG0",
+      "ENTRY_ARB1_250_20251111_123036_900177_LEG1",
+      "ENTRY_ARB1_250_20251111_123036_900177_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:37.224940"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123037_710107",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -12.5,
+    "entry_prices": {
+      "call": 216.55,
+      "put": 229.05,
+      "futures": 203.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123037_710107_LEG0",
+      "ENTRY_ARB1_200_20251111_123037_710107_LEG1",
+      "ENTRY_ARB1_200_20251111_123037_710107_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:37.930416"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123039_825978",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -8.899999999999977,
+    "entry_prices": {
+      "call": 218.8,
+      "put": 227.7,
+      "futures": 203.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123039_825978_LEG0",
+      "ENTRY_ARB1_200_20251111_123039_825978_LEG1",
+      "ENTRY_ARB1_200_20251111_123039_825978_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:39.902175"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123041_139975",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.5,
+      "put": 227.7,
+      "futures": 204.4
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123041_139975_LEG0",
+      "ENTRY_ARB1_200_20251111_123041_139975_LEG1",
+      "ENTRY_ARB1_200_20251111_123041_139975_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:41.731487"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123042_652965",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.5,
+      "put": 227.7,
+      "futures": 243.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123042_652965_LEG0",
+      "ENTRY_ARB1_250_20251111_123042_652965_LEG1",
+      "ENTRY_ARB1_250_20251111_123042_652965_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:42.734738"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123044_471937",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.199999999999989,
+    "entry_prices": {
+      "call": 217.5,
+      "put": 227.7,
+      "futures": 243.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123044_471937_LEG0",
+      "ENTRY_ARB1_250_20251111_123044_471937_LEG1",
+      "ENTRY_ARB1_250_20251111_123044_471937_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:44.547638"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123046_292809",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.25,
+    "entry_prices": {
+      "call": 217.45,
+      "put": 227.7,
+      "futures": 204.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123046_292809_LEG0",
+      "ENTRY_ARB1_200_20251111_123046_292809_LEG1",
+      "ENTRY_ARB1_200_20251111_123046_292809_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:46.883946"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123048_114474",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.25,
+    "entry_prices": {
+      "call": 217.45,
+      "put": 227.7,
+      "futures": 204.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123048_114474_LEG0",
+      "ENTRY_ARB1_200_20251111_123048_114474_LEG1",
+      "ENTRY_ARB1_200_20251111_123048_114474_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:48.191802"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123049_734869",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.849999999999994,
+    "entry_prices": {
+      "call": 216.85,
+      "put": 227.7,
+      "futures": 204.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123049_734869_LEG0",
+      "ENTRY_ARB1_200_20251111_123049_734869_LEG1",
+      "ENTRY_ARB1_200_20251111_123049_734869_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:49.821506"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123051_249074",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.849999999999994,
+    "entry_prices": {
+      "call": 216.85,
+      "put": 227.7,
+      "futures": 204.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123051_249074_LEG0",
+      "ENTRY_ARB1_200_20251111_123051_249074_LEG1",
+      "ENTRY_ARB1_200_20251111_123051_249074_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:51.324813"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123053_165958",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -11.599999999999994,
+    "entry_prices": {
+      "call": 216.85,
+      "put": 228.45,
+      "futures": 204.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123053_165958_LEG0",
+      "ENTRY_ARB1_200_20251111_123053_165958_LEG1",
+      "ENTRY_ARB1_200_20251111_123053_165958_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:53.756066"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123054_478218",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -11.599999999999994,
+    "entry_prices": {
+      "call": 216.85,
+      "put": 228.45,
+      "futures": 242.05
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123054_478218_LEG0",
+      "ENTRY_ARB1_250_20251111_123054_478218_LEG1",
+      "ENTRY_ARB1_250_20251111_123054_478218_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:54.564033"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123055_793055",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -11.599999999999994,
+    "entry_prices": {
+      "call": 216.85,
+      "put": 228.45,
+      "futures": 242.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123055_793055_LEG0",
+      "ENTRY_ARB1_250_20251111_123055_793055_LEG1",
+      "ENTRY_ARB1_250_20251111_123055_793055_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:55.867585"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123057_810375",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -11.599999999999994,
+    "entry_prices": {
+      "call": 216.85,
+      "put": 228.45,
+      "futures": 242.35
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123057_810375_LEG0",
+      "ENTRY_ARB1_250_20251111_123057_810375_LEG1",
+      "ENTRY_ARB1_250_20251111_123057_810375_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:58.392551"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123059_223629",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -12.949999999999989,
+    "entry_prices": {
+      "call": 216.5,
+      "put": 229.45,
+      "futures": 25683.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123059_223629_LEG0",
+      "ENTRY_ARB2_25700_20251111_123059_223629_LEG1",
+      "ENTRY_ARB2_25700_20251111_123059_223629_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:30:59.299981"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123059_733114",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.900000000000006,
+    "entry_prices": {
+      "call": 217.5,
+      "put": 228.4,
+      "futures": 204.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123059_733114_LEG0",
+      "ENTRY_ARB1_200_20251111_123059_733114_LEG1",
+      "ENTRY_ARB1_200_20251111_123059_733114_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:00.254164"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123101_042866",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -12.900000000000006,
+    "entry_prices": {
+      "call": 216.5,
+      "put": 229.4,
+      "futures": 25683.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123101_042866_LEG0",
+      "ENTRY_ARB2_25700_20251111_123101_042866_LEG1",
+      "ENTRY_ARB2_25700_20251111_123101_042866_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:01.119042"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123101_552883",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.900000000000006,
+    "entry_prices": {
+      "call": 217.5,
+      "put": 228.4,
+      "futures": 242.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123101_552883_LEG0",
+      "ENTRY_ARB1_250_20251111_123101_552883_LEG1",
+      "ENTRY_ARB1_250_20251111_123101_552883_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:02.073428"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123102_961404",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.900000000000006,
+    "entry_prices": {
+      "call": 217.5,
+      "put": 228.4,
+      "futures": 242.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123102_961404_LEG0",
+      "ENTRY_ARB1_250_20251111_123102_961404_LEG1",
+      "ENTRY_ARB1_250_20251111_123102_961404_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:03.038440"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123104_578546",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -11.75,
+    "entry_prices": {
+      "call": 216.95,
+      "put": 228.7,
+      "futures": 204.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123104_578546_LEG0",
+      "ENTRY_ARB1_200_20251111_123104_578546_LEG1",
+      "ENTRY_ARB1_200_20251111_123104_578546_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:04.664599"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123106_502424",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -11.75,
+    "entry_prices": {
+      "call": 216.95,
+      "put": 228.7,
+      "futures": 204.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123106_502424_LEG0",
+      "ENTRY_ARB1_200_20251111_123106_502424_LEG1",
+      "ENTRY_ARB1_200_20251111_123106_502424_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:07.092207"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123108_120552",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -11.75,
+    "entry_prices": {
+      "call": 216.95,
+      "put": 228.7,
+      "futures": 204.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123108_120552_LEG0",
+      "ENTRY_ARB1_200_20251111_123108_120552_LEG1",
+      "ENTRY_ARB1_200_20251111_123108_120552_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:08.709621"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123109_834382",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -11.75,
+    "entry_prices": {
+      "call": 216.95,
+      "put": 228.7,
+      "futures": 206.45
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123109_834382_LEG0",
+      "ENTRY_ARB1_200_20251111_123109_834382_LEG1",
+      "ENTRY_ARB1_200_20251111_123109_834382_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:09.914095"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123110_241718",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -13.75,
+    "entry_prices": {
+      "call": 215.95,
+      "put": 229.7,
+      "futures": 25680.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123110_241718_LEG0",
+      "ENTRY_ARB2_25700_20251111_123110_241718_LEG1",
+      "ENTRY_ARB2_25700_20251111_123110_241718_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:10.865344"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123111_250468",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -15.349999999999994,
+    "entry_prices": {
+      "call": 214.35,
+      "put": 229.7,
+      "futures": 25680.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123111_250468_LEG0",
+      "ENTRY_ARB2_25700_20251111_123111_250468_LEG1",
+      "ENTRY_ARB2_25700_20251111_123111_250468_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:11.329357"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123112_661468",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -13.899999999999977,
+    "entry_prices": {
+      "call": 214.8,
+      "put": 228.7,
+      "futures": 239.65
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123112_661468_LEG0",
+      "ENTRY_ARB1_250_20251111_123112_661468_LEG1",
+      "ENTRY_ARB1_250_20251111_123112_661468_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:12.739742"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123114_074099",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -14.349999999999994,
+    "entry_prices": {
+      "call": 214.8,
+      "put": 229.15,
+      "futures": 240.55
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123114_074099_LEG0",
+      "ENTRY_ARB1_250_20251111_123114_074099_LEG1",
+      "ENTRY_ARB1_250_20251111_123114_074099_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:14.155703"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123114_685110",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -14.349999999999994,
+    "entry_prices": {
+      "call": 214.8,
+      "put": 229.15,
+      "futures": 206.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123114_685110_LEG0",
+      "ENTRY_ARB1_200_20251111_123114_685110_LEG1",
+      "ENTRY_ARB1_200_20251111_123114_685110_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:15.109909"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123115_898136",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -15.849999999999994,
+    "entry_prices": {
+      "call": 214.3,
+      "put": 230.15,
+      "futures": 25680.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123115_898136_LEG0",
+      "ENTRY_ARB2_25700_20251111_123115_898136_LEG1",
+      "ENTRY_ARB2_25700_20251111_123115_898136_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:15.982852"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123116_909518",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -16.0,
+    "entry_prices": {
+      "call": 214.3,
+      "put": 230.3,
+      "futures": 25680.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123116_909518_LEG0",
+      "ENTRY_ARB2_25700_20251111_123116_909518_LEG1",
+      "ENTRY_ARB2_25700_20251111_123116_909518_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:18.000647"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123118_217937",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -14.0,
+    "entry_prices": {
+      "call": 215.3,
+      "put": 229.3,
+      "futures": 240.55
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123118_217937_LEG0",
+      "ENTRY_ARB1_250_20251111_123118_217937_LEG1",
+      "ENTRY_ARB1_250_20251111_123118_217937_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:18.985436"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123119_630621",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -14.700000000000017,
+    "entry_prices": {
+      "call": 214.6,
+      "put": 229.3,
+      "futures": 240.55
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123119_630621_LEG0",
+      "ENTRY_ARB1_250_20251111_123119_630621_LEG1",
+      "ENTRY_ARB1_250_20251111_123119_630621_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:19.714587"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123120_438509",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -16.700000000000017,
+    "entry_prices": {
+      "call": 213.6,
+      "put": 230.3,
+      "futures": 25679.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123120_438509_LEG0",
+      "ENTRY_ARB2_25700_20251111_123120_438509_LEG1",
+      "ENTRY_ARB2_25700_20251111_123120_438509_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:20.665272"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123121_445931",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -15.150000000000006,
+    "entry_prices": {
+      "call": 214.6,
+      "put": 229.75,
+      "futures": 206.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123121_445931_LEG0",
+      "ENTRY_ARB1_200_20251111_123121_445931_LEG1",
+      "ENTRY_ARB1_200_20251111_123121_445931_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:21.526004"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123122_453734",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -17.150000000000006,
+    "entry_prices": {
+      "call": 213.6,
+      "put": 230.75,
+      "futures": 25677.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123122_453734_LEG0",
+      "ENTRY_ARB2_25700_20251111_123122_453734_LEG1",
+      "ENTRY_ARB2_25700_20251111_123122_453734_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:22.536327"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123123_462244",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -15.150000000000006,
+    "entry_prices": {
+      "call": 214.6,
+      "put": 229.75,
+      "futures": 206.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123123_462244_LEG0",
+      "ENTRY_ARB1_200_20251111_123123_462244_LEG1",
+      "ENTRY_ARB1_200_20251111_123123_462244_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:23.545939"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123124_169328",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -17.150000000000006,
+    "entry_prices": {
+      "call": 213.6,
+      "put": 230.75,
+      "futures": 25676.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123124_169328_LEG0",
+      "ENTRY_ARB2_25700_20251111_123124_169328_LEG1",
+      "ENTRY_ARB2_25700_20251111_123124_169328_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:24.495376"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123125_177046",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -15.150000000000006,
+    "entry_prices": {
+      "call": 214.6,
+      "put": 229.75,
+      "futures": 206.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123125_177046_LEG0",
+      "ENTRY_ARB1_200_20251111_123125_177046_LEG1",
+      "ENTRY_ARB1_200_20251111_123125_177046_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:25.260527"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123126_087396",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -15.150000000000006,
+    "entry_prices": {
+      "call": 214.6,
+      "put": 229.75,
+      "futures": 206.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123126_087396_LEG0",
+      "ENTRY_ARB1_200_20251111_123126_087396_LEG1",
+      "ENTRY_ARB1_200_20251111_123126_087396_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:26.210628"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123127_499872",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -14.300000000000011,
+    "entry_prices": {
+      "call": 215.45,
+      "put": 229.75,
+      "futures": 240.55
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123127_499872_LEG0",
+      "ENTRY_ARB1_250_20251111_123127_499872_LEG1",
+      "ENTRY_ARB1_250_20251111_123127_499872_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:27.584021"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123128_606741",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -16.30000000000001,
+    "entry_prices": {
+      "call": 214.45,
+      "put": 230.75,
+      "futures": 25676.4
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123128_606741_LEG0",
+      "ENTRY_ARB2_25700_20251111_123128_606741_LEG1",
+      "ENTRY_ARB2_25700_20251111_123128_606741_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:28.691701"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123129_616410",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -14.300000000000011,
+    "entry_prices": {
+      "call": 215.45,
+      "put": 229.75,
+      "futures": 206.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123129_616410_LEG0",
+      "ENTRY_ARB1_200_20251111_123129_616410_LEG1",
+      "ENTRY_ARB1_200_20251111_123129_616410_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:29.702525"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123130_929037",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -14.300000000000011,
+    "entry_prices": {
+      "call": 215.45,
+      "put": 229.75,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123130_929037_LEG0",
+      "ENTRY_ARB1_200_20251111_123130_929037_LEG1",
+      "ENTRY_ARB1_200_20251111_123130_929037_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:31.014452"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123132_741136",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -14.300000000000011,
+    "entry_prices": {
+      "call": 215.45,
+      "put": 229.75,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123132_741136_LEG0",
+      "ENTRY_ARB1_200_20251111_123132_741136_LEG1",
+      "ENTRY_ARB1_200_20251111_123132_741136_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:32.822982"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123134_352172",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -14.300000000000011,
+    "entry_prices": {
+      "call": 215.45,
+      "put": 229.75,
+      "futures": 240.55
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123134_352172_LEG0",
+      "ENTRY_ARB1_250_20251111_123134_352172_LEG1",
+      "ENTRY_ARB1_250_20251111_123134_352172_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:34.951824"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123136_364959",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -14.300000000000011,
+    "entry_prices": {
+      "call": 215.45,
+      "put": 229.75,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123136_364959_LEG0",
+      "ENTRY_ARB1_200_20251111_123136_364959_LEG1",
+      "ENTRY_ARB1_200_20251111_123136_364959_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:36.963143"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123137_672417",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -14.300000000000011,
+    "entry_prices": {
+      "call": 215.45,
+      "put": 229.75,
+      "futures": 241.15
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123137_672417_LEG0",
+      "ENTRY_ARB1_250_20251111_123137_672417_LEG1",
+      "ENTRY_ARB1_250_20251111_123137_672417_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:37.758021"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123139_392436",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -14.300000000000011,
+    "entry_prices": {
+      "call": 215.45,
+      "put": 229.75,
+      "futures": 241.15
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123139_392436_LEG0",
+      "ENTRY_ARB1_250_20251111_123139_392436_LEG1",
+      "ENTRY_ARB1_250_20251111_123139_392436_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:39.480574"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123141_307099",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -14.300000000000011,
+    "entry_prices": {
+      "call": 215.45,
+      "put": 229.75,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123141_307099_LEG0",
+      "ENTRY_ARB1_200_20251111_123141_307099_LEG1",
+      "ENTRY_ARB1_200_20251111_123141_307099_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:41.394752"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123142_518236",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -14.300000000000011,
+    "entry_prices": {
+      "call": 215.45,
+      "put": 229.75,
+      "futures": 241.15
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123142_518236_LEG0",
+      "ENTRY_ARB1_250_20251111_123142_518236_LEG1",
+      "ENTRY_ARB1_250_20251111_123142_518236_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:42.612787"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123144_437294",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -14.300000000000011,
+    "entry_prices": {
+      "call": 215.45,
+      "put": 229.75,
+      "futures": 241.15
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123144_437294_LEG0",
+      "ENTRY_ARB1_250_20251111_123144_437294_LEG1",
+      "ENTRY_ARB1_250_20251111_123144_437294_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:44.528189"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123147_860942",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -11.75,
+    "entry_prices": {
+      "call": 216.6,
+      "put": 228.35,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123147_860942_LEG0",
+      "ENTRY_ARB1_200_20251111_123147_860942_LEG1",
+      "ENTRY_ARB1_200_20251111_123147_860942_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:47.951736"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123149_173649",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -14.050000000000011,
+    "entry_prices": {
+      "call": 215.6,
+      "put": 229.65,
+      "futures": 25680.8
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123149_173649_LEG0",
+      "ENTRY_ARB2_25700_20251111_123149_173649_LEG1",
+      "ENTRY_ARB2_25700_20251111_123149_173649_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:49.776696"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123150_081112",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -12.150000000000006,
+    "entry_prices": {
+      "call": 216.75,
+      "put": 228.9,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123150_081112_LEG0",
+      "ENTRY_ARB1_200_20251111_123150_081112_LEG1",
+      "ENTRY_ARB1_200_20251111_123150_081112_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:50.240994"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123151_090817",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -14.150000000000006,
+    "entry_prices": {
+      "call": 215.75,
+      "put": 229.9,
+      "futures": 25680.8
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123151_090817_LEG0",
+      "ENTRY_ARB2_25700_20251111_123151_090817_LEG1",
+      "ENTRY_ARB2_25700_20251111_123151_090817_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:51.182801"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123151_999718",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -12.050000000000011,
+    "entry_prices": {
+      "call": 216.85,
+      "put": 228.9,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123151_999718_LEG0",
+      "ENTRY_ARB1_200_20251111_123151_999718_LEG1",
+      "ENTRY_ARB1_200_20251111_123151_999718_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:52.125601"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123152_812582",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -12.050000000000011,
+    "entry_prices": {
+      "call": 216.85,
+      "put": 228.9,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123152_812582_LEG0",
+      "ENTRY_ARB1_200_20251111_123152_812582_LEG1",
+      "ENTRY_ARB1_200_20251111_123152_812582_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:53.039049"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123154_120309",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -14.050000000000011,
+    "entry_prices": {
+      "call": 215.85,
+      "put": 229.9,
+      "futures": 25681.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123154_120309_LEG0",
+      "ENTRY_ARB2_25700_20251111_123154_120309_LEG1",
+      "ENTRY_ARB2_25700_20251111_123154_120309_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:54.724926"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123155_526371",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -11.700000000000017,
+    "entry_prices": {
+      "call": 217.2,
+      "put": 228.9,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123155_526371_LEG0",
+      "ENTRY_ARB1_200_20251111_123155_526371_LEG1",
+      "ENTRY_ARB1_200_20251111_123155_526371_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:56.135809"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123156_632066",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -11.700000000000017,
+    "entry_prices": {
+      "call": 217.2,
+      "put": 228.9,
+      "futures": 244.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123156_632066_LEG0",
+      "ENTRY_ARB1_250_20251111_123156_632066_LEG1",
+      "ENTRY_ARB1_250_20251111_123156_632066_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:56.728432"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123157_638370",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -11.700000000000017,
+    "entry_prices": {
+      "call": 217.2,
+      "put": 228.9,
+      "futures": 244.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123157_638370_LEG0",
+      "ENTRY_ARB1_250_20251111_123157_638370_LEG1",
+      "ENTRY_ARB1_250_20251111_123157_638370_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:31:58.249842"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123159_449915",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.400000000000006,
+    "entry_prices": {
+      "call": 218.5,
+      "put": 228.9,
+      "futures": 244.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123159_449915_LEG0",
+      "ENTRY_ARB1_250_20251111_123159_449915_LEG1",
+      "ENTRY_ARB1_250_20251111_123159_449915_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:00.070080"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123200_657397",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -12.400000000000006,
+    "entry_prices": {
+      "call": 217.5,
+      "put": 229.9,
+      "futures": 25683.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123200_657397_LEG0",
+      "ENTRY_ARB2_25700_20251111_123200_657397_LEG1",
+      "ENTRY_ARB2_25700_20251111_123200_657397_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:00.997136"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123201_564115",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -10.400000000000006,
+    "entry_prices": {
+      "call": 218.5,
+      "put": 228.9,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123201_564115_LEG0",
+      "ENTRY_ARB1_200_20251111_123201_564115_LEG1",
+      "ENTRY_ARB1_200_20251111_123201_564115_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:02.686920"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123204_175916",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.400000000000006,
+    "entry_prices": {
+      "call": 218.5,
+      "put": 228.9,
+      "futures": 244.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123204_175916_LEG0",
+      "ENTRY_ARB1_250_20251111_123204_175916_LEG1",
+      "ENTRY_ARB1_250_20251111_123204_175916_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:04.279176"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123207_792057",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -10.400000000000006,
+    "entry_prices": {
+      "call": 218.5,
+      "put": 228.9,
+      "futures": 244.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123207_792057_LEG0",
+      "ENTRY_ARB1_250_20251111_123207_792057_LEG1",
+      "ENTRY_ARB1_250_20251111_123207_792057_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:07.895476"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123209_905756",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -12.400000000000006,
+    "entry_prices": {
+      "call": 217.5,
+      "put": 229.9,
+      "futures": 25684.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123209_905756_LEG0",
+      "ENTRY_ARB2_25700_20251111_123209_905756_LEG1",
+      "ENTRY_ARB2_25700_20251111_123209_905756_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:10.001261"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123211_215131",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -9.650000000000006,
+    "entry_prices": {
+      "call": 219.25,
+      "put": 228.9,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123211_215131_LEG0",
+      "ENTRY_ARB1_200_20251111_123211_215131_LEG1",
+      "ENTRY_ARB1_200_20251111_123211_215131_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:12.331659"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_250_20251111_123212_624734",
+    "strategy": "ARB1",
+    "strike": 250,
+    "entry_spread": -9.650000000000006,
+    "entry_prices": {
+      "call": 219.25,
+      "put": 228.9,
+      "futures": 244.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_250_20251111_123212_624734_LEG0",
+      "ENTRY_ARB1_250_20251111_123212_624734_LEG1",
+      "ENTRY_ARB1_250_20251111_123212_624734_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:12.791911"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123216_447702",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -10.0,
+    "entry_prices": {
+      "call": 218.25,
+      "put": 228.25,
+      "futures": 25686.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123216_447702_LEG0",
+      "ENTRY_ARB2_25700_20251111_123216_447702_LEG1",
+      "ENTRY_ARB2_25700_20251111_123216_447702_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:16.547390"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123217_959189",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -7.75,
+    "entry_prices": {
+      "call": 219.45,
+      "put": 227.2,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123217_959189_LEG0",
+      "ENTRY_ARB1_200_20251111_123217_959189_LEG1",
+      "ENTRY_ARB1_200_20251111_123217_959189_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:18.051082"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123219_573832",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -7.75,
+    "entry_prices": {
+      "call": 219.45,
+      "put": 227.2,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123219_573832_LEG0",
+      "ENTRY_ARB1_200_20251111_123219_573832_LEG1",
+      "ENTRY_ARB1_200_20251111_123219_573832_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:19.681101"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123220_382205",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -9.75,
+    "entry_prices": {
+      "call": 218.45,
+      "put": 228.2,
+      "futures": 25686.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123220_382205_LEG0",
+      "ENTRY_ARB2_25700_20251111_123220_382205_LEG1",
+      "ENTRY_ARB2_25700_20251111_123220_382205_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:20.611820"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123221_393597",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -7.75,
+    "entry_prices": {
+      "call": 219.45,
+      "put": 227.2,
+      "futures": 207.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123221_393597_LEG0",
+      "ENTRY_ARB1_200_20251111_123221_393597_LEG1",
+      "ENTRY_ARB1_200_20251111_123221_393597_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:22.025038"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123222_911786",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -7.75,
+    "entry_prices": {
+      "call": 219.45,
+      "put": 227.2,
+      "futures": 203.15
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123222_911786_LEG0",
+      "ENTRY_ARB1_200_20251111_123222_911786_LEG1",
+      "ENTRY_ARB1_200_20251111_123222_911786_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:23.009103"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123224_428643",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -7.25,
+    "entry_prices": {
+      "call": 219.95,
+      "put": 227.2,
+      "futures": 203.15
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123224_428643_LEG0",
+      "ENTRY_ARB1_200_20251111_123224_428643_LEG1",
+      "ENTRY_ARB1_200_20251111_123224_428643_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:24.553141"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123226_344589",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -7.75,
+    "entry_prices": {
+      "call": 219.15,
+      "put": 226.9,
+      "futures": 25685.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123226_344589_LEG0",
+      "ENTRY_ARB2_25700_20251111_123226_344589_LEG1",
+      "ENTRY_ARB2_25700_20251111_123226_344589_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:26.440741"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123227_958987",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -6.199999999999989,
+    "entry_prices": {
+      "call": 220.15,
+      "put": 226.35,
+      "futures": 203.45
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123227_958987_LEG0",
+      "ENTRY_ARB1_200_20251111_123227_958987_LEG1",
+      "ENTRY_ARB1_200_20251111_123227_958987_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:28.056077"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123228_767989",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -8.199999999999989,
+    "entry_prices": {
+      "call": 219.15,
+      "put": 227.35,
+      "futures": 25686.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123228_767989_LEG0",
+      "ENTRY_ARB2_25700_20251111_123228_767989_LEG1",
+      "ENTRY_ARB2_25700_20251111_123228_767989_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:28.999104"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123229_875775",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -6.199999999999989,
+    "entry_prices": {
+      "call": 220.15,
+      "put": 226.35,
+      "futures": 203.45
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123229_875775_LEG0",
+      "ENTRY_ARB1_200_20251111_123229_875775_LEG1",
+      "ENTRY_ARB1_200_20251111_123229_875775_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:29.974579"
+  },
+  {
+    "signal_id": "ENTRY_ARB1_200_20251111_123230_984708",
+    "strategy": "ARB1",
+    "strike": 200,
+    "entry_spread": -6.199999999999989,
+    "entry_prices": {
+      "call": 220.15,
+      "put": 226.35,
+      "futures": 199.85
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB1_200_20251111_123230_984708_LEG0",
+      "ENTRY_ARB1_200_20251111_123230_984708_LEG1",
+      "ENTRY_ARB1_200_20251111_123230_984708_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:31.086987"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123233_706099",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.5,
+    "entry_prices": {
+      "call": 222.3,
+      "put": 223.8,
+      "futures": 25694.0
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123233_706099_LEG0",
+      "ENTRY_ARB2_25700_20251111_123233_706099_LEG1",
+      "ENTRY_ARB2_25700_20251111_123233_706099_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:33.806595"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123234_716153",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.5,
+    "entry_prices": {
+      "call": 222.3,
+      "put": 223.8,
+      "futures": 25693.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123234_716153_LEG0",
+      "ENTRY_ARB2_25700_20251111_123234_716153_LEG1",
+      "ENTRY_ARB2_25700_20251111_123234_716153_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:34.816122"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123236_728214",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.9000000000000057,
+    "entry_prices": {
+      "call": 222.1,
+      "put": 224.0,
+      "futures": 25693.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123236_728214_LEG0",
+      "ENTRY_ARB2_25700_20251111_123236_728214_LEG1",
+      "ENTRY_ARB2_25700_20251111_123236_728214_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:36.836311"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123238_738732",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.9000000000000057,
+    "entry_prices": {
+      "call": 222.1,
+      "put": 224.0,
+      "futures": 25694.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123238_738732_LEG0",
+      "ENTRY_ARB2_25700_20251111_123238_738732_LEG1",
+      "ENTRY_ARB2_25700_20251111_123238_738732_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:39.370489"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123240_450298",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.9000000000000057,
+    "entry_prices": {
+      "call": 222.1,
+      "put": 224.0,
+      "futures": 25693.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123240_450298_LEG0",
+      "ENTRY_ARB2_25700_20251111_123240_450298_LEG1",
+      "ENTRY_ARB2_25700_20251111_123240_450298_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:40.548116"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123242_264451",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.5,
+    "entry_prices": {
+      "call": 222.5,
+      "put": 224.0,
+      "futures": 25694.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123242_264451_LEG0",
+      "ENTRY_ARB2_25700_20251111_123242_264451_LEG1",
+      "ENTRY_ARB2_25700_20251111_123242_264451_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:42.380717"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123243_477447",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.5999999999999943,
+    "entry_prices": {
+      "call": 222.4,
+      "put": 224.0,
+      "futures": 25693.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123243_477447_LEG0",
+      "ENTRY_ARB2_25700_20251111_123243_477447_LEG1",
+      "ENTRY_ARB2_25700_20251111_123243_477447_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:43.588420"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123245_291405",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -0.8000000000000114,
+    "entry_prices": {
+      "call": 223.1,
+      "put": 223.9,
+      "futures": 25694.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123245_291405_LEG0",
+      "ENTRY_ARB2_25700_20251111_123245_291405_LEG1",
+      "ENTRY_ARB2_25700_20251111_123245_291405_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:45.392675"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123246_503497",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -0.14999999999997726,
+    "entry_prices": {
+      "call": 223.3,
+      "put": 223.45,
+      "futures": 25693.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123246_503497_LEG0",
+      "ENTRY_ARB2_25700_20251111_123246_503497_LEG1",
+      "ENTRY_ARB2_25700_20251111_123246_503497_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:46.605051"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123248_420721",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -0.14999999999997726,
+    "entry_prices": {
+      "call": 223.3,
+      "put": 223.45,
+      "futures": 25693.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123248_420721_LEG0",
+      "ENTRY_ARB2_25700_20251111_123248_420721_LEG1",
+      "ENTRY_ARB2_25700_20251111_123248_420721_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:48.520530"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123251_448060",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -0.14999999999997726,
+    "entry_prices": {
+      "call": 223.3,
+      "put": 223.45,
+      "futures": 25695.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123251_448060_LEG0",
+      "ENTRY_ARB2_25700_20251111_123251_448060_LEG1",
+      "ENTRY_ARB2_25700_20251111_123251_448060_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:51.550177"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123252_359150",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -0.14999999999997726,
+    "entry_prices": {
+      "call": 223.3,
+      "put": 223.45,
+      "futures": 25694.5
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123252_359150_LEG0",
+      "ENTRY_ARB2_25700_20251111_123252_359150_LEG1",
+      "ENTRY_ARB2_25700_20251111_123252_359150_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:53.002186"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123253_469288",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -0.14999999999997726,
+    "entry_prices": {
+      "call": 223.3,
+      "put": 223.45,
+      "futures": 25693.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123253_469288_LEG0",
+      "ENTRY_ARB2_25700_20251111_123253_469288_LEG1",
+      "ENTRY_ARB2_25700_20251111_123253_469288_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:53.569267"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123255_587725",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -0.14999999999997726,
+    "entry_prices": {
+      "call": 223.3,
+      "put": 223.45,
+      "futures": 25694.9
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123255_587725_LEG0",
+      "ENTRY_ARB2_25700_20251111_123255_587725_LEG1",
+      "ENTRY_ARB2_25700_20251111_123255_587725_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:55.690564"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123258_318198",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": 0.19999999999998863,
+    "entry_prices": {
+      "call": 223.0,
+      "put": 222.8,
+      "futures": 25694.4
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123258_318198_LEG0",
+      "ENTRY_ARB2_25700_20251111_123258_318198_LEG1",
+      "ENTRY_ARB2_25700_20251111_123258_318198_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:32:58.416685"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123302_453341",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.0,
+    "entry_prices": {
+      "call": 221.8,
+      "put": 222.8,
+      "futures": 25694.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123302_453341_LEG0",
+      "ENTRY_ARB2_25700_20251111_123302_453341_LEG1",
+      "ENTRY_ARB2_25700_20251111_123302_453341_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:33:02.557744"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123317_396128",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.1999999999999886,
+    "entry_prices": {
+      "call": 221.55,
+      "put": 222.75,
+      "futures": 25695.2
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123317_396128_LEG0",
+      "ENTRY_ARB2_25700_20251111_123317_396128_LEG1",
+      "ENTRY_ARB2_25700_20251111_123317_396128_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:33:17.497658"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123321_338367",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.1999999999999886,
+    "entry_prices": {
+      "call": 221.55,
+      "put": 222.75,
+      "futures": 25694.3
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123321_338367_LEG0",
+      "ENTRY_ARB2_25700_20251111_123321_338367_LEG1",
+      "ENTRY_ARB2_25700_20251111_123321_338367_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:33:21.952232"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123323_555607",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.1999999999999886,
+    "entry_prices": {
+      "call": 221.55,
+      "put": 222.75,
+      "futures": 25694.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123323_555607_LEG0",
+      "ENTRY_ARB2_25700_20251111_123323_555607_LEG1",
+      "ENTRY_ARB2_25700_20251111_123323_555607_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:33:23.663668"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123328_503124",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.9000000000000057,
+    "entry_prices": {
+      "call": 220.85,
+      "put": 222.75,
+      "futures": 25694.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123328_503124_LEG0",
+      "ENTRY_ARB2_25700_20251111_123328_503124_LEG1",
+      "ENTRY_ARB2_25700_20251111_123328_503124_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:33:28.614914"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123330_324387",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.9000000000000057,
+    "entry_prices": {
+      "call": 220.85,
+      "put": 222.75,
+      "futures": 25694.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123330_324387_LEG0",
+      "ENTRY_ARB2_25700_20251111_123330_324387_LEG1",
+      "ENTRY_ARB2_25700_20251111_123330_324387_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:33:30.428641"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123330_833065",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": -1.9000000000000057,
+    "entry_prices": {
+      "call": 220.85,
+      "put": 222.75,
+      "futures": 25694.6
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123330_833065_LEG0",
+      "ENTRY_ARB2_25700_20251111_123330_833065_LEG1",
+      "ENTRY_ARB2_25700_20251111_123330_833065_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:33:31.952664"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251111_123400_506646",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "entry_spread": 3.549999999999983,
+    "entry_prices": {
+      "call": 223.85,
+      "put": 220.3,
+      "futures": 25699.1
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_25700_20251111_123400_506646_LEG0",
+      "ENTRY_ARB2_25700_20251111_123400_506646_LEG1",
+      "ENTRY_ARB2_25700_20251111_123400_506646_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:34:00.609309"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_200_20251111_123401_215993",
+    "strategy": "ARB2",
+    "strike": 200,
+    "entry_spread": 3.549999999999983,
+    "entry_prices": {
+      "call": 223.85,
+      "put": 220.3,
+      "futures": 197.7
+    },
+    "lot_size": 1,
+    "entry_order_ids": [
+      "ENTRY_ARB2_200_20251111_123401_215993_LEG0",
+      "ENTRY_ARB2_200_20251111_123401_215993_LEG1",
+      "ENTRY_ARB2_200_20251111_123401_215993_LEG2"
+    ],
+    "saved_at": "2025-11-11T12:34:01.551263"
+  }
+]

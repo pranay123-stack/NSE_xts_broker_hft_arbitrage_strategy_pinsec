@@ -1,0 +1,40 @@
+# ==============================================================================
+# MARKET DATA PROCESS CONFIGURATION
+# ==============================================================================
+# Process: market_data_process
+# Dependencies: xts.yaml, redis.yaml, instrument.yaml
+# ==============================================================================
+
+process:
+  name: "market_data"
+  enabled: true
+
+# Trading mode
+trading_mode: "real"                   # "paper" or "real"
+
+# Subscription
+subscription:
+  auto_subscribe: true
+  message_code: 1501                   # Touchline data
+
+# Tick validation
+validation:
+  enabled: true
+  max_tick_age_seconds: 5
+  min_ltp: 0.01
+
+# Market hours (IST)
+market_hours:
+  market_open: "09:15:00"
+  market_close: "15:30:00"
+
+# Recovery
+recovery:
+  auto_restart: true
+  max_restarts: 5
+  restart_delay_seconds: 5
+
+# Performance
+performance:
+  heartbeat_interval_seconds: 5
+  log_every_n_ticks: 1000

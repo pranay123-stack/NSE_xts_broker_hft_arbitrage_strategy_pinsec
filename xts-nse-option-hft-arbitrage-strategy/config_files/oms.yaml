@@ -1,0 +1,72 @@
+# ==============================================================================
+# ORDER MANAGEMENT SYSTEM CONFIGURATION
+# ==============================================================================
+# Process: oms_process
+# Dependencies: redis.yaml, database.yaml
+# ==============================================================================
+
+process:
+  name: "oms"
+  enabled: true
+
+# Trading mode
+trading_mode: "real"                   # "paper" or "real"
+
+# Order processing
+order_processing:
+  order_timeout_seconds: 30
+  ack_timeout_seconds: 5
+  max_concurrent_orders: 100
+  max_pending_orders: 50
+
+# Order types
+order_types:
+  supported: ["MARKET", "LIMIT", "STOPLIMIT", "STOPMARKET"]
+  default_type: "LIMIT"
+  default_validity: "DAY"
+
+# Product types
+product_types:
+  supported: ["NRML", "MIS"]
+  default_type: "NRML"
+
+# Order limits
+order_limits:
+  min_order_size: 1
+  max_order_size: 100
+  max_order_value: 10000000
+  freeze_quantity: 1800
+
+# Multi-leg execution
+multi_leg:
+  enabled: true
+  execution_mode: "parallel"
+  max_legs: 10
+  leg_timeout_ms: 500
+  rollback_on_failure: true
+
+# Modifications
+modifications:
+  max_modifications_per_order: 5
+  modification_timeout_seconds: 10
+
+# Cancellations
+cancellations:
+  cancel_timeout_seconds: 10
+  auto_cancel_on_disconnect: true
+  cancel_pending_on_shutdown: true
+
+# Order tracking
+tracking:
+  order_id_prefix: "XTS"
+  persist_to_db: true
+
+# Recovery
+recovery:
+  auto_restart: true
+  max_restarts: 3
+  restart_delay_seconds: 5
+
+# Performance
+performance:
+  heartbeat_interval_seconds: 5

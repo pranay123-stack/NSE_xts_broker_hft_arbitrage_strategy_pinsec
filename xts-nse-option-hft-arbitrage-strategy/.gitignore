@@ -1,0 +1,133 @@
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ============================================
+# Virtual Environment
+# ============================================
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ============================================
+# Logs
+# ============================================
+logs/*.log
+*.log
+*.log.*
+
+# ============================================
+# State Files (Runtime Data)
+# ============================================
+states/*.json
+states/
+
+# ============================================
+# Trading Results & Data
+# ============================================
+paper_trades_*.json
+trade_results_*.json
+*.csv
+*.xlsx
+data/*.csv
+data/*.json
+
+# ============================================
+# Sensitive Information
+# ============================================
+.env
+.env.*
+credentials.json
+secrets.json
+config_private.py
+*_private.py
+*.key
+*.pem
+
+# API Keys (Be Extra Careful!)
+**/API_KEY*
+**/API_SECRET*
+
+# ============================================
+# IDE & Editor
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ============================================
+# OS Generated
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============================================
+# Jupyter Notebook
+# ============================================
+.ipynb_checkpoints/
+*.ipynb
+
+# ============================================
+# Testing
+# ============================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ============================================
+# Database
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================
+# Backup Files
+# ============================================
+old_files_backup/
+backup/
+*.bak
+*.backup
+
+# ============================================
+# Temporary Files
+# ============================================
+tmp/
+temp/
+*.tmp

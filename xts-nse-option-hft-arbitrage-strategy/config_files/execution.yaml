@@ -1,0 +1,74 @@
+# ==============================================================================
+# EXECUTION ENGINE CONFIGURATION
+# ==============================================================================
+# Process: execution_process
+# Dependencies: xts.yaml, redis.yaml
+# ==============================================================================
+
+process:
+  name: "execution"
+  enabled: true
+
+# Trading mode
+trading_mode: "real"                   # "paper" or "real"
+
+# Execution settings
+execution:
+  order_timeout_seconds: 30
+  fill_timeout_seconds: 60
+  max_retries: 3
+  retry_delay_ms: 100
+
+# Order defaults
+order_defaults:
+  exchange_segment: "NSEFO"
+  product_type: "NRML"
+  order_type: "LIMIT"
+  validity: "DAY"
+
+# Multi-leg execution
+multi_leg:
+  enabled: true
+  execution_order: "parallel"
+  leg_timeout_ms: 500
+  max_legs: 10
+  rollback_on_failure: true
+
+# Slippage control
+slippage:
+  max_allowed_points: 2.0
+  max_allowed_percent: 0.5
+  abort_on_high_slippage: true
+
+# Price validation
+price_validation:
+  enabled: true
+  max_deviation_percent: 5.0
+  stale_ltp_seconds: 5
+
+# Rate limiting
+rate_limiting:
+  enabled: true
+  max_orders_per_second: 10
+  max_orders_per_minute: 100
+  throttle_delay_ms: 500
+
+# Fill processing
+fill_processing:
+  allow_partial_fills: true
+  min_fill_ratio: 0.1
+
+# Error handling
+error_handling:
+  reconnect_on_disconnect: true
+  max_reconnect_attempts: 5
+
+# Recovery
+recovery:
+  auto_restart: true
+  max_restarts: 3
+  restart_delay_seconds: 5
+
+# Performance
+performance:
+  heartbeat_interval_seconds: 5

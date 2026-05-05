@@ -1,0 +1,61 @@
+# ==============================================================================
+# REDIS CONFIGURATION
+# ==============================================================================
+# Single source of truth for Redis settings
+# Used by: All processes
+# ==============================================================================
+
+connection:
+  host: "localhost"
+  port: 6379
+  db: 0
+  password: null
+  max_connections: 50
+  socket_timeout: 5
+  decode_responses: false
+
+# Redis Streams (inter-process communication)
+streams:
+  ticks: "xts:ticks"
+  signals: "xts:signals"
+  approved_signals: "xts:approved_signals"
+  execution_requests: "xts:execution_requests"
+  execution_responses: "xts:execution_responses"
+  position_updates: "xts:position_updates"
+  subscriptions: "xts:subscriptions"
+  system: "xts:system"
+  dlq: "xts:dlq"
+
+# Consumer groups (one per process)
+consumer_groups:
+  market_data: "market_data_group"
+  strategy: "strategy_group"
+  rms: "rms_group"
+  oms: "oms_group"
+  execution: "execution_group"
+  position_manager: "position_group"
+
+# Stream read settings
+stream_settings:
+  max_length: 10000
+  block_ms: 100
+  count: 100
+  auto_ack: false
+
+# Hash keys (state storage)
+hash_keys:
+  positions_open: "xts:positions:open"
+  orders_active: "xts:orders:active"
+  pnl_today: "xts:pnl:today"
+  tick_latest: "xts:tick:latest"
+  heartbeats: "xts:heartbeats"
+
+# Special keys
+keys:
+  kill_switch: "xts:kill_switch"
+  system_state: "xts:system:state"
+
+# PubSub channels
+pubsub:
+  commands: "xts:commands"
+  alerts: "xts:alerts"

@@ -1,0 +1,899 @@
+================================================================================
+                    XTS HFT SYSTEM v4 - ARCHITECTURE DOCUMENT
+                    High-Frequency Trading Platform for NSE
+================================================================================
+
+================================================================================
+                           SYSTEM FLOW DIAGRAM
+================================================================================
+
+                              XTS BROKER API
+    +-------------------------------------------------------------------+
+    |  Market Data WebSocket    |    Interactive Orders REST/WebSocket  |
+    +-------------+-------------+---------------------------+-----------+
+                  |                                         |
+                  | (Live Ticks)                            | (Order Fills)
+                  v                                         ^
+    +-------------------+                          +-------------------+
+    |   MARKET DATA     |                          |    EXECUTION      |
+    |    PROCESS        |                          |     PROCESS       |
+    +--------+----------+                          +--------^----------+
+             |                                              |
+             | xts:ticks                                    | xts:execution_requests
+             v                                              |
+    +-------------------+                          +-------------------+
+    |    STRATEGY       |------ xts:signals ------>|       OMS         |
+    |    PROCESS        |<--- xts:strategy_updates-|     PROCESS       |
+    +-------------------+                          +--------+----------+
+                                                            |
+                                           +----------------+----------------+
+                                           |                                 |
+                                           v                                 v
+                                 +-------------------+             +-------------------+
+                                 |       RMS         |             |  POSITION         |
+                                 |     PROCESS       |             |   MANAGER         |
+                                 +-------------------+             +-------------------+
+                                           ^                                 ^
+                                           |                                 |
+                                 xts:risk_requests              xts:position_updates
+                                 xts:risk_responses
+
+
+================================================================================
+                    DETAILED DATA FLOW ARCHITECTURE
+================================================================================
+
++-----------------------------------------------------------------------------+
+|                                REDIS STREAMS                                 |
++-----------------------------------------------------------------------------+
+
+    [XTS WebSocket]
+          |
+          v
+    +-----------+     +-----------+     +-----------+     +-----------+
+    |  MARKET   |---->| STRATEGY  |---->|    OMS    |---->| EXECUTION |
+    |   DATA    |     |  ENGINE   |     |  ENGINE   |     |  ENGINE   |
+    +-----------+     +-----------+     +-----------+     +-----------+
+          |                 |                 |                 |
+          |  xts:ticks      |  xts:signals    |                 |
+          +-------->--------+-------->--------+                 |
+                                              |                 |
+                            xts:risk_requests |                 |
+                                    +---------v---------+       |
+                                    |       RMS         |       |
+                                    |    (Risk Mgmt)    |       |
+                                    +---------+---------+       |
+                                              |                 |
+                            xts:risk_responses|                 |
+                                    +---------v---------+       |
+                                    |  (Back to OMS)    |       |
+                                    +-------------------+       |
+                                              |                 |
+                            xts:execution_requests              |
+                                    +-------------------+       |
+                                    |  (To Execution)   |-------+
+                                    +-------------------+
+                                              |
+                            xts:execution_responses
+                                    +---------v---------+
+                                    |  (Back to OMS)    |
+                                    +-------------------+
+                                              |
+                            xts:position_updates
+                                    +---------v---------+
+                                    |   POSITION MGR    |
+                                    +-------------------+
+
+
+================================================================================
+                    COMPLETE SIGNAL-TO-FILL FLOW
+================================================================================
+
+Step 1: Market Data Ingestion
+    +------------------------------------------------------------------+
+    | XTS Broker --> WebSocket --> Market Data Process --> Redis       |
+    |                                                                  |
+    | Output: xts:ticks stream                                         |
+    | Data: {instrument_id, ltp, bid, ask, volume, timestamp}          |
+    +------------------------------------------------------------------+
+
+Step 2: Strategy Signal Generation
+    +------------------------------------------------------------------+
+    | xts:ticks --> Strategy Engine --> xts:signals                    |
+    |                                                                  |
+    | Logic: Put-Call Parity Arbitrage                                 |
+    |   - C - P = F - K (Theoretical)                                  |
+    |   - If deviation > threshold --> Generate Signal                 |
+    |                                                                  |
+    | Output: {signal_id, type, instrument_id, side, qty, price}       |
+    +------------------------------------------------------------------+
+
+Step 3: Order Management
+    +------------------------------------------------------------------+
+    | xts:signals --> OMS --> xts:risk_requests                        |
+    |                                                                  |
+    | Actions:                                                         |
+    |   - Create Order entity                                          |
+    |   - Request RMS validation                                       |
+    |   - Track order state                                            |
+    +------------------------------------------------------------------+
+
+Step 4: Risk Validation
+    +------------------------------------------------------------------+
+    | xts:risk_requests --> RMS --> xts:risk_responses                 |
+    |                                                                  |
+    | Checks:                                                          |
+    |   1. Position Limit Check                                        |
+    |   2. Daily Loss Limit Check                                      |
+    |   3. Order Size Check                                            |
+    |                                                                  |
+    | Output: {order_id, approved: true/false, reason}                 |
+    +------------------------------------------------------------------+
+
+Step 5: Order Execution
+    +------------------------------------------------------------------+
+    | xts:execution_requests --> Execution --> XTS Broker API          |
+    |                                                                  |
+    | Actions:                                                         |
+    |   - Place order via REST API                                     |
+    |   - Wait for fill via WebSocket                                  |
+    |   - Publish fill response                                        |
+    |                                                                  |
+    | Output: xts:execution_responses                                  |
+    +------------------------------------------------------------------+
+
+Step 6: Position Update
+    +------------------------------------------------------------------+
+    | xts:position_updates --> Position Manager --> Redis + TimescaleDB|
+    |                                                                  |
+    | Actions:                                                         |
+    |   - Aggregate position                                           |
+    |   - Calculate P&L                                                |
+    |   - Persist to database                                          |
+    +------------------------------------------------------------------+
+
+
+================================================================================
+                    MULTI-LEG ORDER FLOW (3-LEG ARBITRAGE)
+================================================================================
+
+    +-------------------------------------------------------------------+
+    |                    STRATEGY generates multi-leg signal             |
+    +-------------------------------------------------------------------+
+                                    |
+                                    v
+    +-------------------------------------------------------------------+
+    |                    OMS creates MultilegOrder                       |
+    |  +---------------+  +---------------+  +---------------+          |
+    |  | Leg 1: CALL   |  | Leg 2: PUT    |  | Leg 3: FUT    |          |
+    |  | BUY 75 lots   |  | SELL 75 lots  |  | SELL 75 lots  |          |
+    |  +---------------+  +---------------+  +---------------+          |
+    +-------------------------------------------------------------------+
+                                    |
+                                    v
+    +-------------------------------------------------------------------+
+    |                    RMS validates aggregate risk                    |
+    |  Combined Position Impact + Combined P&L Impact                   |
+    +-------------------------------------------------------------------+
+                                    |
+                         (If Approved)
+                                    v
+    +-------------------------------------------------------------------+
+    |                    EXECUTION - Parallel Placement                  |
+    |  +---------------+  +---------------+  +---------------+          |
+    |  |  Thread 1     |  |  Thread 2     |  |  Thread 3     |          |
+    |  |  Place CALL   |  |  Place PUT    |  |  Place FUT    |          |
+    |  +-------+-------+  +-------+-------+  +-------+-------+          |
+    |          |                  |                  |                  |
+    |          v                  v                  v                  |
+    |      Fill CALL          Fill PUT           Fill FUT               |
+    +-------------------------------------------------------------------+
+                                    |
+                                    v
+    +-------------------------------------------------------------------+
+    |                    POSITION MANAGER aggregates all 3               |
+    +-------------------------------------------------------------------+
+
+
+================================================================================
+                    PROCESS RESPONSIBILITIES
+================================================================================
+
+1. MARKET DATA PROCESS
+   Location: src/processes/market_data/
+   ---------------------------------------------------------------------------
+   - Connects to XTS Broker WebSocket API for live market data
+   - Authenticates using market data credentials (xts_api.yaml)
+   - Subscribes to futures and options instruments (NIFTY)
+   - Receives real-time tick data (LTP, bid, ask, volume, timestamp)
+   - Validates incoming tick data for integrity
+   - Publishes validated ticks to Redis stream: xts:ticks
+   - Maintains WebSocket connection with auto-reconnect
+   - Handles instrument subscription/unsubscription requests
+   - Caches latest tick per instrument for quick access
+   - Logs all market data events for debugging
+   - Detects market hours and halts outside trading time
+   - Recovery: Auto-reconnects on WebSocket failure
+
+2. STRATEGY ENGINE PROCESS
+   Location: src/processes/strategy/
+   ---------------------------------------------------------------------------
+   - Consumes tick data from Redis stream: xts:ticks
+   - Maintains in-memory price state for all instruments
+   - Implements Put-Call Parity arbitrage strategy:
+     * Formula: C - P = F - K (Call - Put = Futures - Strike)
+     * Detects mispricing when deviation exceeds threshold
+     * ARB1: Futures overpriced (Sell Fut, Buy Synthetic)
+     * ARB2: Synthetic overpriced (Buy Fut, Sell Synthetic)
+   - Generates entry signals when arbitrage opportunity detected
+   - Monitors open positions for exit conditions:
+     * Profit target hit
+     * Stop loss hit
+     * Maximum holding time exceeded
+   - Generates exit signals when exit conditions met
+   - Publishes signals to Redis stream: xts:signals
+   - Dynamically updates ATM strike as futures price moves
+   - Requests subscription for new Call/Put instruments
+   - Persists signals to TimescaleDB for recovery
+   - Listens for order status updates from OMS
+   - Respects kill switch - halts signal generation if active
+   - Recovery: Loads pending signals from DB on restart
+
+3. OMS (ORDER MANAGEMENT SYSTEM) PROCESS
+   Location: src/processes/oms/
+   ---------------------------------------------------------------------------
+   - Consumes signals from Redis stream: xts:signals
+   - Creates Order entities from signals with unique order IDs
+   - Manages order lifecycle state machine:
+     * PENDING -> RISK_PENDING -> RISK_APPROVED/REJECTED
+     * RISK_APPROVED -> EXECUTION_PENDING -> FILLED/REJECTED
+   - Sends orders to RMS for validation via xts:risk_requests
+   - Consumes RMS responses from xts:risk_responses
+   - Routes approved orders to Execution via xts:execution_requests
+   - Consumes execution fills from xts:execution_responses
+   - Publishes fills to Position Manager via xts:position_updates
+   - Publishes order status back to Strategy via xts:strategy_updates
+   - Supports multi-leg orders (3-leg arbitrage):
+     * Creates MultilegOrder with leg entities
+     * Tracks aggregate state across all legs
+     * Waits for all legs to fill before completion
+   - Persists orders to TimescaleDB for audit trail
+   - Maintains order cache in Redis for OMS crash recovery
+   - Fetches latest prices from cache for order pricing
+   - Recovery: Loads pending orders from DB, re-queues in-flight
+
+4. RMS (RISK MANAGEMENT SYSTEM) PROCESS
+   Location: src/processes/rms/
+   ---------------------------------------------------------------------------
+   - Consumes risk requests from Redis stream: xts:risk_requests
+   - Performs sequential risk validation checks:
+     1. Order Size Check:
+        * Validates quantity <= MAX_ORDER_SIZE (100 lots)
+        * Rejects oversized orders
+     2. Position Limit Check:
+        * Validates current_position + new_order <= MAX_POS (900 lots)
+        * Tracks positions per instrument
+        * Tracks total concurrent positions (max 10)
+     3. Daily Loss Limit Check:
+        * Validates daily_pnl - potential_loss >= -MAX_DAILY_LOSS
+        * Tracks realized + unrealized P&L
+        * Warning at threshold (15,000 INR)
+        * Halt at limit (25,000 INR)
+   - Supports multi-leg aggregate risk checks
+   - Publishes responses to xts:risk_responses
+   - Triggers kill switch on critical loss (100,000 INR)
+   - Circuit breaker: 5 consecutive losing trades
+   - Persists P&L summaries and risk breaches to DB
+   - Logs all risk decisions for audit
+   - Recovery: Loads position totals and daily P&L from DB
+
+5. EXECUTION PROCESS
+   Location: src/processes/execution/
+   ---------------------------------------------------------------------------
+   - Consumes orders from Redis stream: xts:execution_requests
+   - Authenticates with XTS Interactive API (order placement)
+   - Places orders via XTS REST API:
+     * Builds order payload (segment, instrument, side, qty, type)
+     * Sends POST request to /orders endpoint
+     * Receives AppOrderID on success
+   - Listens for order status via XTS WebSocket:
+     * Filled: Extracts fill price, quantity
+     * Rejected: Captures rejection reason
+     * Cancelled: Handles cancellation
+   - Publishes execution responses to xts:execution_responses
+   - Supports parallel multi-leg execution:
+     * Uses ThreadPool with 5 workers
+     * Places all legs simultaneously
+     * Collects all fills before responding
+   - Optimized for low latency:
+     * HFTOptimizedClient for Redis
+     * Connection pooling
+     * Minimal serialization overhead
+   - Handles order modifications and cancellations
+   - Recovery: Tracks pending orders, WebSocket auto-reconnect
+
+6. POSITION MANAGER PROCESS
+   Location: src/processes/position_manager/
+   ---------------------------------------------------------------------------
+   - Consumes fills from Redis stream: xts:position_updates
+   - Aggregates positions by instrument:
+     * Maintains single Position per instrument
+     * Tracks side (LONG/SHORT), quantity, avg entry price
+     * Updates on each fill
+   - Calculates P&L in real-time:
+     * Unrealized P&L: (Current Price - Entry Price) x Quantity
+     * Realized P&L: (Exit Price - Entry Price) x Quantity
+     * Daily P&L: Sum of all realized + unrealized
+   - Persists position state to Redis for quick access
+   - Persists position snapshots to TimescaleDB every N seconds
+   - Detects position close (quantity = 0) and archives
+   - Handles new trading day detection:
+     * Resets unrealized P&L
+     * Carries forward open positions
+   - Provides position queries for RMS and Strategy
+   - Recovery: Loads open positions from DB on restart
+
+
+================================================================================
+                    FOLDER RESPONSIBILITIES
+================================================================================
+
+config_files/
+    - Contains all 17 YAML configuration files
+    - Single source of truth for all system settings
+    - master.yaml: Lists all config files to load in order
+    - trading_mode.yaml: PAPER or LIVE trading mode
+    - environment.yaml: Development/Production flags
+    - instrument.yaml: NIFTY futures specifications
+    - redis.yaml: Redis connection and stream names
+    - xts_api.yaml: XTS broker API credentials
+    - timescaledb.yaml: Database connection settings
+    - strategy.yaml: Entry/exit thresholds and parameters
+    - oms.yaml: Order management settings
+    - execution.yaml: Order execution settings
+    - position.yaml: Position tracking settings
+    - rms.yaml: Risk limits and thresholds
+    - monitoring.yaml: Health check and alert settings
+    - logging.yaml: Log levels and rotation
+    - market_data.yaml: Market data settings
+    - nse_market.yaml: NSE-specific settings (holidays, hours)
+    - recovery.yaml: Crash recovery behavior
+
+scripts/
+    - Contains 21 shell scripts for system management
+    - start_system.sh: Master startup (all 6 processes in order)
+    - stop_system.sh: Graceful shutdown of all processes
+    - run_supervisor.sh: Process supervisor with auto-restart
+    - run_market_data.sh: Start Market Data process
+    - run_strategy.sh: Start Strategy process
+    - run_oms.sh: Start OMS process
+    - run_risk_monitor.sh: Start RMS process
+    - start_position_manager.sh: Start Position Manager
+    - setup_timescaledb.sh: Initialize database schema
+    - timescaledb_reset.sh: Clear database tables
+    - redis_reset.sh: Flush Redis streams
+    - reset_all.sh: Complete system reset
+    - monitor_system.sh: Real-time dashboard
+    - start_monitoring.sh: Start monitoring service
+    - verify_integration.sh: Integration tests
+    - recovery_cli.sh: Manual recovery tool
+
+src/
+    - Main source code directory
+    - Contains processes/ and shared/ subdirectories
+
+src/processes/
+    - Contains all 6 independent trading processes
+    - Each process is a standalone Python application
+    - Processes communicate only via Redis streams
+
+src/processes/market_data/
+    - Market data consumption and publishing
+    - handler.py: Main orchestrator
+    - xts_websocket.py: WebSocket client for XTS
+    - tick_publisher.py: Publishes to xts:ticks
+    - tick.py: Tick data structure
+    - subscription_manager.py: Manages subscriptions
+    - config.py: Process-specific configuration
+
+src/processes/strategy/
+    - Trading strategy and signal generation
+    - handler.py: Main loop with tick consumption
+    - tick_consumer.py: Consumes from xts:ticks
+    - price_state.py: In-memory price cache
+    - entry_checker.py: Arbitrage entry logic
+    - exit_checker.py: Exit condition logic
+    - signal_publisher.py: Publishes to xts:signals
+    - signal.py: Signal data structure
+    - db_persister.py: Persists signals to DB
+
+src/processes/oms/
+    - Order management and lifecycle
+    - handler.py: Multi-threaded orchestrator
+    - signal_consumer.py: Consumes from xts:signals
+    - order.py: Order entity and state machine
+    - order_tracker.py: In-memory order tracking
+    - risk_requester.py: Sends to RMS
+    - execution_requester.py: Sends to Execution
+    - position_publisher.py: Publishes fills
+    - strategy_publisher.py: Order status updates
+    - db_persister.py: Order persistence
+    - multileg_*.py: Multi-leg order support
+
+src/processes/rms/
+    - Risk management and validation
+    - handler.py: Main loop with 2 threads
+    - request_consumer.py: Consumes risk requests
+    - response_publisher.py: Publishes responses
+    - position_limit_check.py: Position limit validation
+    - loss_limit_check.py: P&L limit validation
+    - order_size_check.py: Order size validation
+    - risk_result.py: Risk check result structure
+    - db_persister.py: P&L and breach logging
+    - multileg_*.py: Aggregate risk for multi-leg
+
+src/processes/execution/
+    - Order execution via broker API
+    - handler.py: Execution orchestrator
+    - order_consumer.py: Consumes execution requests
+    - order_placer.py: Places orders via XTS API
+    - xts_interactive.py: WebSocket for order status
+    - response_publisher.py: Publishes fills
+    - execution_response.py: Response structure
+    - parallel_executor.py: Multi-leg parallel execution
+
+src/processes/position_manager/
+    - Position tracking and P&L calculation
+    - handler.py: Main loop
+    - update_consumer.py: Consumes position updates
+    - position_aggregator.py: Aggregates positions
+    - position.py: Position entity
+    - pnl_calculator.py: P&L calculation logic
+    - db_persister.py: Position persistence
+
+src/shared/
+    - Shared modules used by all processes
+    - 94 Python files across 9 subdirectories
+
+src/shared/config/
+    - Configuration loading and management
+    - config_loader.py: Loads and merges YAML configs
+    - config_managers.py: Process-specific config access
+    - config_watcher.py: Live config reload
+
+src/shared/redis/
+    - Redis client and stream wrappers
+    - __init__.py: HFTClient main facade
+    - connection_wrapper.py: Connection lifecycle
+    - stream_wrapper.py: Stream publish/consume
+    - state_wrapper.py: Position/order state
+    - cache_wrapper.py: Tick caching
+    - channel_wrapper.py: Pub/Sub for alerts
+    - resilient_consumer.py: Auto-recovery consumer
+    - hft_optimized_client.py: Low-latency client
+    - lua_scripts.py: Atomic Redis operations
+
+src/shared/database/
+    - TimescaleDB integration
+    - connection.py: Connection pool
+    - trading_data_manager.py: Main facade
+    - repositories/: Data access objects
+      - signal_repository.py
+      - order_repository.py
+      - position_repository.py
+      - pnl_repository.py
+    - domain/models/: Entity models
+    - schema/: SQL DDL files
+
+src/shared/logging/
+    - HFT-optimized logging
+    - __init__.py: get_logger() factory
+    - logger.py: HFTLogger implementation
+    - formatters.py: Text/Color/JSON formatters
+    - handlers.py: Console and file handlers
+    - config.py: Log configuration
+
+src/shared/monitoring/
+    - System health and alerting
+    - monitoring_service.py: Main facade
+    - process_supervisor.py: Auto-restart supervisor
+    - process/: Process-specific monitors
+    - system/: CPU, memory, latency monitors
+    - redis/: Redis health monitor
+    - timescaledb/: Database monitor
+    - alert/: Alert manager and notifier
+    - dashboard/: Terminal dashboard
+
+src/shared/error_management/
+    - Exception hierarchy and recovery
+    - exceptions.py: Custom exception classes
+    - recovery_strategies.py: Recovery actions
+
+src/shared/xts_api/
+    - XTS broker API integration
+    - Connect.py: API connection handler
+    - MarketDepthRowInfo.py: Market data structures
+
+src/shared/xts_interactive_login/
+    - XTS Interactive (order) authentication
+
+src/shared/xts_marketdata_login/
+    - XTS Market Data authentication
+
+logs/
+    - Log files organized by date
+    - logs/2025-12-XX/oms.log
+    - logs/2025-12-XX/strategy.log
+    - logs/2025-12-XX/market_data.log
+    - etc.
+
+data/
+    - Data storage directory
+    - Historical tick data
+    - Backtest data
+
+docs/
+    - Documentation files
+    - System design documents
+    - Refactoring guides
+    - API documentation
+
+tests/
+    - Test suite
+    - Unit tests
+    - Integration tests
+
+
+================================================================================
+                    FILE RESPONSIBILITIES (KEY FILES)
+================================================================================
+
+PROCESS ENTRY POINTS:
+--------------------
+src/processes/market_data/run.py
+    - Entry point for Market Data process
+    - Initializes logging, config, Redis, WebSocket
+    - Starts main handler loop
+    - Handles graceful shutdown on SIGTERM
+
+src/processes/strategy/run.py
+    - Entry point for Strategy process
+    - Initializes config, Redis, DB connection
+    - Starts tick consumer and signal generator
+    - Registers SystemHaltListener for kill switch
+
+src/processes/oms/run.py
+    - Entry point for OMS process
+    - Starts 3 consumer threads in parallel
+    - Manages order lifecycle coordination
+    - Handles multi-leg order aggregation
+
+src/processes/rms/run.py
+    - Entry point for RMS process
+    - Loads position state from DB
+    - Starts risk validation loop
+    - Manages kill switch triggers
+
+src/processes/execution/run.py
+    - Entry point for Execution process
+    - Authenticates with XTS Interactive API
+    - Starts order placement loop
+    - Manages parallel execution for multi-leg
+
+src/processes/position_manager/run.py
+    - Entry point for Position Manager
+    - Loads positions from DB
+    - Starts fill consumer loop
+    - Periodic DB persistence
+
+SHARED MODULE FACADES:
+---------------------
+src/shared/redis/__init__.py (HFTClient)
+    - Main Redis client facade
+    - Publish/consume methods for streams
+    - State persistence methods
+    - Tick cache methods
+    - Graceful shutdown with state save
+
+src/shared/database/trading_data_manager.py
+    - Main database facade
+    - Save/load signals, orders, positions
+    - Query P&L data
+    - Recovery data loading
+
+src/shared/logging/__init__.py (get_logger)
+    - Logger factory function
+    - Returns HFTLogger instance per component
+    - Handles component name normalization
+
+src/shared/config/config_loader.py
+    - YAML configuration loader
+    - Merges multiple config files
+    - Provides dot-notation access
+    - Environment variable substitution
+
+src/shared/monitoring/monitoring_service.py
+    - Monitoring facade
+    - Aggregates all health checks
+    - Manages alert rules
+    - Provides dashboard data
+
+src/shared/monitoring/process_supervisor.py
+    - Process supervisor for auto-restart
+    - Monitors process heartbeats
+    - Triggers kill switch on critical crash
+    - Manages graceful shutdown
+
+CONFIGURATION FILES:
+-------------------
+config_files/master.yaml
+    - Lists all config files to load
+    - Defines load order for merging
+
+config_files/redis.yaml
+    - HOST, PORT, DB
+    - Stream names (xts:ticks, xts:signals, etc.)
+    - Consumer group names
+    - Stream settings (max_length, block_ms)
+
+config_files/rms.yaml
+    - Position limits (per instrument, total)
+    - Order limits (size, rate)
+    - P&L limits (daily loss, per trade)
+    - Circuit breaker settings
+    - Kill switch threshold
+
+config_files/strategy.yaml
+    - Entry threshold (minimum arbitrage spread)
+    - Exit targets (profit, stop loss)
+    - Max holding time
+    - Position sizing
+
+config_files/xts_api.yaml
+    - Market Data API credentials
+    - Interactive API credentials
+    - API URLs
+    - Connection settings
+
+SHELL SCRIPTS:
+-------------
+scripts/start_system.sh
+    - Starts Redis health check
+    - Starts Position Manager
+    - Starts RMS
+    - Starts OMS
+    - Starts Market Data
+    - Starts Strategy
+    - Verifies all processes running
+
+scripts/stop_system.sh
+    - Sends SIGTERM to all processes
+    - Waits for graceful shutdown
+    - Kills remaining processes
+
+scripts/run_supervisor.sh
+    - Starts process supervisor
+    - Monitors all 6 processes
+    - Auto-restarts on crash
+    - Respects kill switch
+
+
+================================================================================
+                    REDIS STREAM SPECIFICATIONS
+================================================================================
+
+STREAM: xts:ticks
+    Producer: Market Data
+    Consumer: Strategy (strategy_group)
+    Message Format:
+    {
+        "instrument_id": 49543,
+        "ltp": 24500.50,
+        "bid": 24500.00,
+        "ask": 24501.00,
+        "bid_qty": 100,
+        "ask_qty": 150,
+        "volume": 5000000,
+        "timestamp": 1734002400000,
+        "exchange": "NFO"
+    }
+
+STREAM: xts:signals
+    Producer: Strategy
+    Consumer: OMS (oms_group)
+    Message Format:
+    {
+        "signal_id": "SIG-abc12345",
+        "signal_type": "entry" | "exit",
+        "instrument_id": 49544,
+        "side": "BUY" | "SELL",
+        "quantity": 75,
+        "price": 500.50,
+        "strategy_id": "ARB1",
+        "timestamp": 1734002400000,
+        "position_id": "pos_xyz" (only for exit)
+    }
+
+STREAM: xts:risk_requests
+    Producer: OMS
+    Consumer: RMS (risk_group)
+    Message Format:
+    {
+        "order_id": "ORD-xyz789",
+        "instrument_id": 49544,
+        "side": "BUY",
+        "quantity": 75,
+        "price": 500.50,
+        "order_type": "LIMIT"
+    }
+
+STREAM: xts:risk_responses
+    Producer: RMS
+    Consumer: OMS (oms_group)
+    Message Format:
+    {
+        "order_id": "ORD-xyz789",
+        "approved": true | false,
+        "reason": "Approved" | "Position limit exceeded"
+    }
+
+STREAM: xts:execution_requests
+    Producer: OMS
+    Consumer: Execution (execution_group)
+    Message Format:
+    {
+        "order_id": "ORD-xyz789",
+        "instrument_id": 49544,
+        "side": "BUY",
+        "quantity": 75,
+        "price": 500.50,
+        "order_type": "LIMIT"
+    }
+
+STREAM: xts:execution_responses
+    Producer: Execution
+    Consumer: OMS (oms_group)
+    Message Format:
+    {
+        "order_id": "ORD-xyz789",
+        "status": "FILLED" | "REJECTED" | "CANCELLED",
+        "fill_price": 500.25,
+        "fill_quantity": 75,
+        "app_order_id": "XTS12345",
+        "timestamp": 1734002400100
+    }
+
+STREAM: xts:position_updates
+    Producer: OMS
+    Consumer: Position Manager (position_group)
+    Message Format:
+    {
+        "order_id": "ORD-xyz789",
+        "instrument_id": 49544,
+        "side": "BUY",
+        "quantity": 75,
+        "fill_price": 500.25,
+        "timestamp": 1734002400100
+    }
+
+STREAM: xts:strategy_updates
+    Producer: OMS
+    Consumer: Strategy (strategy_group)
+    Message Format:
+    {
+        "signal_id": "SIG-abc12345",
+        "order_id": "ORD-xyz789",
+        "status": "FILLED" | "REJECTED",
+        "fill_price": 500.25,
+        "timestamp": 1734002400100
+    }
+
+
+================================================================================
+                    KILL SWITCH MECHANISM
+================================================================================
+
+REDIS KEY: rms:kill_switch
+
+TRIGGER CONDITIONS:
+    1. Daily loss exceeds 100,000 INR
+    2. Critical process crash (OMS, Execution, RMS)
+    3. Manual activation via CLI
+
+KILL SWITCH DATA:
+    {
+        "active": "true",
+        "reason": "Max daily loss exceeded",
+        "triggered_at": "2025-12-26T10:30:00",
+        "triggered_by": "RMS"
+    }
+
+BEHAVIOR WHEN ACTIVE:
+    - Strategy: Stops generating new signals
+    - OMS: Rejects new signals, processes only pending orders
+    - Execution: Cancels all pending orders
+    - RMS: Continues monitoring, no new approvals
+
+RESET PROCEDURE:
+    1. Investigate root cause
+    2. Fix underlying issue
+    3. Execute: redis-cli DEL rms:kill_switch
+    4. Restart affected processes
+
+
+================================================================================
+                    RECOVERY SCENARIOS
+================================================================================
+
+SCENARIO 1: Single Process Crash (Non-Critical)
+    Example: Strategy process dies
+    Detection: Heartbeat expires in Redis
+    Recovery:
+        - Supervisor detects via heartbeat check
+        - Auto-restart with exponential backoff
+        - Process loads state from TimescaleDB
+        - Resumes from last known position
+
+SCENARIO 2: Critical Process Crash
+    Example: OMS or Execution dies
+    Detection: SystemHaltListener in other processes
+    Recovery:
+        - Kill switch activated automatically
+        - All processes enter safe mode
+        - Manual intervention required
+        - Clear kill switch after fix
+        - Restart all processes
+
+SCENARIO 3: Redis Crash
+    Detection: Connection lost in all processes
+    Recovery:
+        - Exponential backoff reconnection
+        - Consumer groups resume from last ACK
+        - State recovered from TimescaleDB
+        - Some in-flight messages may be lost
+
+SCENARIO 4: Same-Day Restart
+    Example: System restarted during trading day
+    Recovery:
+        - Each process loads state from TimescaleDB
+        - RMS loads: position totals, daily P&L
+        - OMS loads: pending orders, re-queues in-flight
+        - Position Manager loads: open positions
+        - Strategy loads: pending signals
+
+SCENARIO 5: New Trading Day
+    Detection: Date change in timestamp
+    Recovery:
+        - RMS: Resets daily P&L to 0
+        - Position Manager: Resets unrealized P&L
+        - All positions carried forward
+        - New trading session begins clean
+
+
+================================================================================
+                    TECHNOLOGY STACK
+================================================================================
+
+Language:        Python 3.10+
+Message Queue:   Redis 6.0+ (Streams, Pub/Sub, Hashes)
+Database:        PostgreSQL 13+ with TimescaleDB extension
+Broker API:      XTS Interactive API (REST + WebSocket)
+Dependencies:    redis-py, psycopg2, websocket-client, pyyaml
+Deployment:      Shell scripts with process supervisor
+
+
+================================================================================
+                    TOTAL FILE COUNT
+================================================================================
+
+Python Files:     173 (.py)
+YAML Configs:      17 (.yaml)
+Shell Scripts:     21 (.sh)
+Documentation:     14 (.md)
+---------------------------------
+Total:            225 files
+
+
+================================================================================
+                    END OF ARCHITECTURE DOCUMENT
+================================================================================

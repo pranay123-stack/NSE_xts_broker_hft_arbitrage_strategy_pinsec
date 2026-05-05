@@ -1,0 +1,78 @@
+# ==============================================================================
+# POSITION MANAGER CONFIGURATION
+# ==============================================================================
+# Process: position_manager_process
+# Dependencies: xts.yaml, redis.yaml, database.yaml
+# ==============================================================================
+
+process:
+  name: "position_manager"
+  enabled: true
+
+# Trading mode
+trading_mode: "real"                   # "paper" or "real"
+
+# Position tracking
+tracking:
+  enabled: true
+  update_interval_ms: 100
+  realtime_mtm: true
+
+# Position limits
+limits:
+  max_positions: 20
+  max_position_size: 500               # Max lots
+  max_position_value: 5000000          # INR
+
+# P&L calculation
+pnl:
+  method: "fifo"                       # fifo, lifo, average
+  calculation_interval_seconds: 1
+  include_brokerage: true
+  include_taxes: true
+  brokerage_per_order: 20
+  stt_rate: 0.0001
+  gst_rate: 0.18
+
+# Duplicate fill detection
+duplicate_detection:
+  enabled: true
+  max_tracked_fills: 10000
+  fill_id_ttl_seconds: 86400
+
+# Auto square-off
+auto_square_off:
+  enabled: true
+  time: "15:15"
+  square_off_mis_only: true
+  warning_minutes_before: 10
+
+# Reconciliation
+reconciliation:
+  enabled: true
+  interval_seconds: 300
+  reconcile_on_startup: true
+  alert_on_mismatch: true
+
+# EOD processing
+eod:
+  eod_time: "15:30:00"
+  generate_report: true
+  persist_to_db: true
+  carry_forward_nrml: true
+
+# Persistence
+persistence:
+  save_to_redis: true
+  save_to_db: true
+  snapshot_interval_seconds: 60
+
+# Recovery
+recovery:
+  auto_restart: true
+  max_restarts: 3
+  restart_delay_seconds: 3
+
+# Performance
+performance:
+  heartbeat_interval_seconds: 5

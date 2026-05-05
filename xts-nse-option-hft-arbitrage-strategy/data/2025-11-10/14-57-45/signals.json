@@ -1,0 +1,50 @@
+[
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251110_145754_455294",
+    "signal_type": "ENTRY",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "call_ltp": 231.55,
+    "put_ltp": 215.95,
+    "fut_ltp": 25709.9,
+    "spread": 7.1999999999985675,
+    "decision": "ENTRY_ARB2",
+    "reason": "Strategy decision",
+    "status": "FILLED",
+    "saved_at": "2025-11-10T14:57:54.456891",
+    "updated_at": "2025-11-10T14:57:54.497307",
+    "oms_status": "SUCCESS"
+  },
+  {
+    "signal_id": "EXIT_ARB2_25700_20251110_150158_572674",
+    "signal_type": "EXIT",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "call_ltp": 227.4,
+    "put_ltp": 220.4,
+    "fut_ltp": 25705.5,
+    "spread": 0.0,
+    "decision": "EXIT_ARB2",
+    "reason": "Strategy decision",
+    "status": "FILLED",
+    "saved_at": "2025-11-10T15:01:58.574029",
+    "updated_at": "2025-11-10T15:01:58.614998",
+    "oms_status": "SUCCESS"
+  },
+  {
+    "signal_id": "ENTRY_ARB2_25700_20251110_150201_506446",
+    "signal_type": "ENTRY",
+    "strategy": "ARB2",
+    "strike": 25700,
+    "call_ltp": 226.2,
+    "put_ltp": 221.4,
+    "fut_ltp": 25700.5,
+    "spread": 5.799999999999983,
+    "decision": "ENTRY_ARB2",
+    "reason": "Strategy decision",
+    "status": "FILLED",
+    "saved_at": "2025-11-10T15:02:01.507560",
+    "updated_at": "2025-11-10T15:02:02.049683",
+    "oms_status": "SUCCESS"
+  }
+]

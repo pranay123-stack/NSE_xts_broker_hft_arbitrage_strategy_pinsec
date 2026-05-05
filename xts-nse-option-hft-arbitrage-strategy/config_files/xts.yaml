@@ -1,0 +1,27 @@
+# ==============================================================================
+# XTS API CONFIGURATION
+# ==============================================================================
+# Single source of truth for XTS API credentials
+# Used by: Market Data, Execution Engine
+# ==============================================================================
+
+credentials:
+  api_key: "b3ddf1c528f8ad3a2b9544"
+  api_secret: "Ulfx670@YN"
+  source: "WEBAPI"
+  base_url: "https://imt.irage.in"
+
+connection:
+  timeout_seconds: 30
+  max_retries: 3
+  retry_delay_seconds: 2
+
+websocket:
+  reconnect_on_disconnect: true
+  max_reconnect_attempts: 10
+  reconnect_delay_seconds: 2
+  heartbeat_interval_seconds: 30
+
+rate_limits:
+  max_orders_per_second: 10
+  max_orders_per_minute: 100

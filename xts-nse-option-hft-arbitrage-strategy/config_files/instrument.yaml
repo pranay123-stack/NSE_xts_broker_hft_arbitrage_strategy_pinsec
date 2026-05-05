@@ -1,0 +1,17 @@
+# ==============================================================================
+# INSTRUMENT CONFIGURATION
+# ==============================================================================
+# Single source of truth for trading instrument
+# Used by: Market Data, Strategy, Execution
+# ==============================================================================
+
+instrument:
+  name: "NIFTY"
+  display: "NIFTY FUT 26Dec2025"
+  expiry: "26Dec2025"
+  futures_id: 49543
+  exchange: "NSE"
+  segment: "NSEFO"
+  lot_size: 75
+  strike_step: 50
+  tick_size: 0.05

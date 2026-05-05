@@ -1,0 +1,58 @@
+# ==============================================================================
+# STRATEGY PROCESS CONFIGURATION
+# ==============================================================================
+# Process: strategy_process (Put-Call Parity Arbitrage)
+# Dependencies: redis.yaml, instrument.yaml, nse_market.yaml
+# ==============================================================================
+
+process:
+  name: "strategy"
+  enabled: true
+
+# Trading mode
+trading_mode: "real"                   # "paper" or "real"
+
+# Strategy identity
+strategy:
+  name: "PutCallParity"
+  type: "arbitrage"
+  version: "1.0.0"
+  # Entry conditions
+  entry:
+    min_spread: 5.0                      # Minimum spread to enter (points)
+    max_spread: 100.0                    # Maximum spread
+    min_pnl_per_lot: 50.0                # Minimum profit per lot (INR)
+    min_confidence: 0.6                  # Minimum confidence (0-1)
+    max_tick_age_seconds: 2              # Maximum tick data age
+  # Exit conditions
+  exit:
+    profit_target: 100.0                 # Points
+    stop_loss: -50.0                     # Points (negative)
+    max_holding_seconds: 300             # 5 minutes max hold
+
+# Transaction costs
+costs:
+  brokerage_per_lot: 20.0
+  stt_rate: 0.0001
+  slippage_points: 0.5
+
+# Signal generation
+signal:
+  max_signals_per_minute: 10
+  min_signal_interval_seconds: 5
+  signal_ttl_seconds: 30
+
+# Position sizing
+position_sizing:
+  default_lots: 1
+  max_lots_per_signal: 10
+
+# Recovery
+recovery:
+  auto_restart: true
+  max_restarts: 5
+  restart_delay_seconds: 3
+
+# Performance
+performance:
+  heartbeat_interval_seconds: 5

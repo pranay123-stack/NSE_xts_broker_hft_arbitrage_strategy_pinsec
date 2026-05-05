@@ -1,0 +1,20 @@
+# ==============================================================================
+# MASTER CONFIGURATION FILE
+# ==============================================================================
+# Lists all config files to load in order
+# ==============================================================================
+
+config_files:
+  - xts.yaml
+  - redis.yaml
+  - database.yaml
+  - instrument.yaml
+  - nse_market.yaml
+  - market_data.yaml
+  - strategy.yaml
+  - rms.yaml
+  - oms.yaml
+  - execution.yaml
+  - position.yaml
+  - monitoring.yaml
+  - trading_mode.yaml

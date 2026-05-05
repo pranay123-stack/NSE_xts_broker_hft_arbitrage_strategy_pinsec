@@ -1,0 +1,84 @@
+# ==============================================================================
+# TRADING MODE CONFIGURATION
+# ==============================================================================
+# Controls paper vs real trading mode
+# ==============================================================================
+
+trading_mode:
+  paper_trading: true          # true = paper trading, false = real trading
+  mode: "paper"                # "paper" or "real"
+
+environment:
+  current: "development"       # "development", "staging", "production"
+  paper_trading: true          # Backward compatibility
+
+# XTS API Configuration (backward compatibility layer)
+xts_api:
+  interactive:
+    API_KEY: "b3ddf1c528f8ad3a2b9544"
+    API_SECRET: "Ulfx670@YN"
+    SOURCE: "WEBAPI"
+    URL: "https://imt.irage.in"
+  market_data:
+    API_KEY: "b3ddf1c528f8ad3a2b9544"
+    API_SECRET: "Ulfx670@YN"
+    SOURCE: "WEBAPI"
+    URL: "https://imt.irage.in"
+    DEFAULT_FUTURES_ID: 26000
+    BROADCAST_MODE: "full"
+
+# Redis settings (backward compatibility)
+redis_settings:
+  HOST: "localhost"
+  PORT: 6379
+  DB: 0
+  USE_STREAMS: true
+  USE_PUBSUB_FOR_TICKS: true
+
+redis_api:
+  CHANNELS:
+    tick_channel: "xts:ticks"
+    signal_channel: "xts:signals"
+    order_channel: "xts:orders"
+  STREAMS:
+    tick_stream: "xts:tick_stream"
+    signal_stream: "xts:signal_stream"
+
+# Logging settings
+logging_settings:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_enabled: true
+  console_enabled: true
+
+# RMS settings (backward compatibility)
+rms_settings:
+  pnl_limits:
+    max_daily_loss: -50000.0
+    max_daily_profit: 100000.0
+  position_limits:
+    max_positions: 10
+    max_lots_per_position: 50
+
+# Risk configuration (backward compatibility)
+risk:
+  loss_limits:
+    MAX_DAILY_LOSS: -50000.0
+  position_limits:
+    MAX_POSITIONS: 10
+    MAX_POSITION_VALUE: 500000.0
+    MAX_OPEN_ORDERS: 20
+
+# Position limits (used by strategy)
+position_limits:
+  max_position_per_instrument: 100
+  max_total_positions: 500
+  max_lots_per_order: 50
+
+# TimescaleDB config (backward compatibility for position_manager)
+TimescaleDB:
+  HOST: "localhost"
+  PORT: 5432
+  DATABASE: "trading_state"
+  USER: "trading_user"
+  PASSWORD: "trading_secure_2024"

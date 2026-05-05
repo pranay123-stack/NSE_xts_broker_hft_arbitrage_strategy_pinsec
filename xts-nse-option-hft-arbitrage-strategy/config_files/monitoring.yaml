@@ -1,0 +1,54 @@
+# ==============================================================================
+# MONITORING & LOGGING CONFIGURATION
+# ==============================================================================
+# Health checks, alerts, and logging settings
+# Used by: All processes, Monitor script
+# ==============================================================================
+
+# Logging
+logging:
+  level: "INFO"
+  console: true
+  log_dir: "logs"
+  rotation:
+    max_size_mb: 100
+    max_files: 10
+    compress: true
+
+# Health checks
+health:
+  enabled: true
+  interval_seconds: 5
+  timeout_seconds: 2
+
+# Process heartbeats
+heartbeat:
+  interval_seconds: 5
+  stale_threshold_seconds: 15
+
+# Alerts
+alerts:
+  enabled: true
+  throttle_seconds: 60
+
+  thresholds:
+    daily_loss_warning: 15000
+    daily_loss_critical: 40000
+    latency_warning_ms: 100
+    latency_critical_ms: 500
+    no_ticks_seconds: 30
+
+  channels:
+    logs: true
+    telegram: false
+    email: false
+
+# Metrics
+metrics:
+  enabled: true
+  update_interval_seconds: 1
+  track:
+    - pnl
+    - positions
+    - orders
+    - latency

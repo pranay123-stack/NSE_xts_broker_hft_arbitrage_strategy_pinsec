@@ -1,0 +1,61 @@
+# ==============================================================================
+# NSE MARKET CONFIGURATION
+# ==============================================================================
+# NSE trading hours, holidays, and exchange limits
+# Used by: Strategy, RMS, Position Manager
+# ==============================================================================
+
+# Market hours (IST)
+market_hours:
+  pre_open_start: "09:00:00"
+  pre_open_end: "09:08:00"
+  market_open: "09:15:00"
+  market_close: "15:30:00"
+
+# Strategy timing
+strategy_timing:
+  start_time: "09:15:00"
+  no_new_entry_time: "15:25:00"
+  force_exit_time: "15:30:00"
+
+# NSE Holidays 2025
+holidays_2025:
+  - "2025-01-26"   # Republic Day
+  - "2025-02-26"   # Mahashivratri
+  - "2025-03-14"   # Holi
+  - "2025-03-31"   # Id-Ul-Fitr
+  - "2025-04-10"   # Mahavir Jayanti
+  - "2025-04-14"   # Dr. Ambedkar Jayanti
+  - "2025-04-18"   # Good Friday
+  - "2025-05-01"   # Maharashtra Day
+  - "2025-06-07"   # Bakri Id
+  - "2025-08-15"   # Independence Day
+  - "2025-08-27"   # Ganesh Chaturthi
+  - "2025-10-02"   # Gandhi Jayanti
+  - "2025-10-21"   # Dussehra
+  - "2025-11-01"   # Diwali (Laxmi Pujan)
+  - "2025-11-05"   # Gurunanak Jayanti
+  - "2025-12-25"   # Christmas
+
+# Exchange limits
+limits:
+  # Freeze quantity (per order)
+  nifty_freeze_qty: 1800
+  banknifty_freeze_qty: 900
+
+  # Position limits
+  max_open_interest: 6750000000        # 6,750 Cr per contract
+  max_position_per_client: 500000      # 5 lakh qty
+
+  # Order limits
+  max_order_value: 10000000            # 1 Cr per order
+  max_orders_per_second: 10
+
+  # Price bands
+  daily_circuit_limit_percent: 20.0
+
+# Margin requirements (approximate)
+margins:
+  span_margin_multiplier: 1.0
+  exposure_margin_percent: 3.0
+  min_margin_per_nifty_lot: 50000

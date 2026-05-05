@@ -1,0 +1,69 @@
+# ==============================================================================
+# RISK MANAGEMENT SYSTEM CONFIGURATION
+# ==============================================================================
+# Process: rms_process
+# Dependencies: redis.yaml, nse_market.yaml
+# ==============================================================================
+
+process:
+  name: "rms"
+  enabled: true
+
+# Trading mode
+trading_mode: "real"                   # "paper" or "real"
+
+# Position limits
+position_limits:
+  max_position_per_instrument: 900     # Max lots per instrument
+  max_position_value: 5000000          # Max value per position (INR)
+  max_open_positions: 10               # Max concurrent positions
+
+# Order limits
+order_limits:
+  max_order_size: 100                  # Max lots per order
+  min_order_size: 1
+  max_order_value: 1000000             # Max order value (INR)
+  max_orders_per_second: 5
+  max_orders_per_minute: 60
+  freeze_quantity: 1800                # NIFTY freeze qty
+
+# P&L limits
+pnl_limits:
+  max_daily_loss: 50000                # Max daily loss (INR)
+  daily_loss_warning: 30000            # Warning threshold
+  max_loss_per_trade: 5000             # Max loss per trade
+  max_consecutive_losses: 5            # Circuit breaker trigger
+
+# Exposure limits
+exposure_limits:
+  max_gross_exposure: 10000000         # 1 Crore gross
+  max_net_exposure: 5000000            # 50 Lakh net
+
+# Circuit breaker
+circuit_breaker:
+  enabled: true
+  trigger_on_daily_loss: 50000
+  trigger_on_consecutive_losses: 5
+  cooldown_seconds: 300
+
+# Kill switch
+kill_switch:
+  enabled: true
+  threshold: 100000                    # Critical loss (INR)
+  auto_cancel_orders: true
+  stop_new_orders: true
+
+# Market hours
+market_hours:
+  enforce: true
+  buffer_minutes: 5                    # Stop trading 5 min before close
+
+# Recovery
+recovery:
+  auto_restart: true
+  max_restarts: 3
+  restart_delay_seconds: 2
+
+# Performance
+performance:
+  heartbeat_interval_seconds: 5
